@@ -22,15 +22,19 @@ A curated list of genuinely useful free online tools — calculators, converters
 
 ### TikTok Tools
 
-- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
+- [UtilzyHub TikTok Engagement Rate Calculator](https://utilzyhub.com/seo-tools/tiktok-engagement-rate-calculator/) ⭐ — Calculate a TikTok account's engagement rate by followers and by views, free with no signup. _Free_
+- [UtilzyHub TikTok Influencer Earnings Calculator](https://utilzyhub.com/finance-tools/tiktok-influencer-earnings-calculator/) ⭐ — Estimate a TikTok creator's earnings and brand deal rates from followers and engagement, free with no signup. _Free_
 - [Exolyt](https://exolyt.com/) — TikTok analytics platform for tracking accounts, engagement and influencer performance. _Freemium_
 - [Social Blade](https://socialblade.com/) — Social media statistics and analytics for TikTok, YouTube, Instagram and other platforms. _Freemium_
 
 ### Image Tools
 
-- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
+- [UtilzyHub Image to WebP Converter](https://utilzyhub.com/image-tools/image-to-webp-converter/) ⭐ — Convert images to WebP format in your browser for smaller, faster-loading website images. _Free_
 - [TinyPNG](https://tinypng.com/) — Popular online image compressor for PNG, JPG and WebP files using smart lossy compression. _Freemium_
 - [Squoosh](https://squoosh.app/) — Image compression and conversion tool from Google that runs entirely in your browser. _Free_
+- [Remove.bg](https://www.remove.bg/) ⭐ — Remove the background from any image automatically in seconds using AI, with free low-resolution downloads. _Freemium_
+- [iLoveIMG](https://www.iloveimg.com/) ⭐ — Online image toolset to compress, resize, crop, convert and edit photos and images in bulk. _Freemium_
+- [Photopea](https://www.photopea.com/) ⭐ — Advanced online photo editor that opens PSD, AI, XD and RAW files and runs entirely in the browser. _Freemium_
 
 ### Finance Tools
 
@@ -38,8 +42,30 @@ A curated list of genuinely useful free online tools — calculators, converters
 
 ### Developer Tools
 
-- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
+- [UtilzyHub JSON Formatter & Validator](https://utilzyhub.com/developer-tools/json-formatter-validator/) ⭐ — Format, beautify and validate JSON data online, free and private in your browser. _Free_
 - [JSONLint](https://jsonlint.com/) — Long-running online JSON validator and formatter for checking JSON syntax errors. _Free_
+
+### PDF Tools
+
+- [iLovePDF](https://www.ilovepdf.com/) ⭐ — Online PDF toolset to merge, split, compress, convert and sign PDF files, used by hundreds of millions monthly. _Freemium_
+- [Smallpdf](https://smallpdf.com/) ⭐ — Popular online PDF platform to compress, convert, merge, split, edit and sign PDF documents in the browser. _Freemium_
+
+### File Converters
+
+- [Convertio](https://convertio.co/) ⭐ — Online file converter supporting over 300 formats across documents, images, audio, video, ebooks and archives. _Freemium_
+- [CloudConvert](https://cloudconvert.com/) ⭐ — Online converter for more than 200 file formats including documents, images, video, audio, ebooks and spreadsheets. _Freemium_
+
+### Design Tools
+
+- [Canva](https://www.canva.com/) ⭐ — Hugely popular online design platform for social media posts, presentations, logos, posters and videos with templates. _Freemium_
+
+### Language Tools
+
+- [DeepL Translator](https://www.deepl.com/) ⭐ — AI-powered translator known for natural, accurate translations across more than 30 languages for text and documents. _Freemium_
+
+### Calculator Tools
+
+- [Calculator.net](https://www.calculator.net/) ⭐ — Large collection of free online calculators for finance, math, health, unit conversions and everyday calculations. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned

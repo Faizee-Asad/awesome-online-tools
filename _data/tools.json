@@ -88,6 +88,22 @@
     "url": "https://kitnuv.com/en/remove-exif.html"
   },
   {
+    "category": "Image Tools",
+    "description": "AI photo enhancer that unblurs photos, removes backgrounds for transparent PNGs, changes backgrounds, and upscales images 2x to 4x online.",
+    "featured": false,
+    "name": "Picgrow",
+    "pricing": "Freemium",
+    "url": "https://picgrow.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Six free browser image tools: background remover, compressor, passport photo maker, QR generator and image to PDF. No signup or uploads.",
+    "featured": false,
+    "name": "PhotoZap Tools",
+    "pricing": "Free",
+    "url": "https://photozaptools.com/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -216,6 +232,22 @@
     "url": "https://feecalculator.github.io/fee-calculator/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free calculators for prop-firm position sizing, Coast FIRE, salary negotiation and local business marketing ROI, with formulas and worked examples shown.",
+    "featured": false,
+    "name": "MasFaz Wealth Calculators",
+    "pricing": "Freemium",
+    "url": "https://masajioppa.github.io/2026-wealth-fire-and-prop-trading-calculators/calculators/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free customer lifetime value calculator for online stores and service businesses, with the formula explained, a worked example and an FAQ.",
+    "featured": false,
+    "name": "Munja Customer Lifetime Value Calculator",
+    "pricing": "Free",
+    "url": "https://getmunja.com/tools/customer-lifetime-value-calculator"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -328,6 +360,14 @@
     "url": "https://saathbio.com/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Generate cursed, glitchy Zalgo-style Unicode text for free in your browser. Copy and paste anywhere, no sign-up.",
+    "featured": false,
+    "name": "Cursed Text Lab",
+    "pricing": "Free",
+    "url": "https://cursedtextlab.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -384,6 +424,14 @@
     "url": "https://freewebapp.pages.dev/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Free browser-based gamepad tester for buttons, sticks, triggers and vibration using the Gamepad API, no install or signup.",
+    "featured": false,
+    "name": "GamepadTesterPro",
+    "pricing": "Free",
+    "url": "https://www.gamepadtesterpro.com"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -398,6 +446,14 @@
     "name": "PDF to 4x6",
     "pricing": "Free",
     "url": "https://pdfto4x6.com/"
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Free PDF compressor that shrinks files to an exact target size locally in your browser. No upload, account, or watermark.",
+    "featured": false,
+    "name": "ShrinkAny",
+    "pricing": "Free",
+    "url": "https://shrinkany.com"
   },
   {
     "category": "Calculator Tools",
@@ -790,6 +846,22 @@
     "name": "RoofPitchLab — Roof Pitch Calculator",
     "pricing": "Free",
     "url": "https://roofpitchcalculator.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up.",
+    "featured": false,
+    "name": "EverydayToolz",
+    "pricing": "Free",
+    "url": "https://everydaytoolz.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser.",
+    "featured": false,
+    "name": "GLPKit",
+    "pricing": "Free",
+    "url": "https://glpkit.com/"
   },
   {
     "category": "Travel Tools",

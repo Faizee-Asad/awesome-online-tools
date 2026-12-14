@@ -64,6 +64,14 @@
     "url": "https://www.imgflowtools.com/"
   },
   {
+    "category": "Image Tools",
+    "description": "Generate printable coloring pages from a text prompt or photo; free plan includes 3 pages a day with watermark.",
+    "featured": false,
+    "name": "InkPopAI",
+    "pricing": "Freemium",
+    "url": "https://inkpopai.com/ai-coloring-page-generator"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -134,6 +142,38 @@
     "name": "Eutaxflow",
     "pricing": "Free",
     "url": "https://eutaxflow.com"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free US take-home pay calculator for all 50 states: federal and state tax, Social Security and Medicare, runs in your browser.",
+    "featured": false,
+    "name": "Paycheck Pulse",
+    "pricing": "Free",
+    "url": "https://mypaycheckpulse.online"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up.",
+    "featured": false,
+    "name": "Free Freelancer Tools",
+    "pricing": "Free",
+    "url": "https://faasss.github.io/faasss/tools/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Five connected calculators for US freelancers: hourly rate, platform fees, 1099 taxes, income goal and budget, using 2026 IRS figures.",
+    "featured": false,
+    "name": "USA Freelance Calculator",
+    "pricing": "Free",
+    "url": "https://usafreelancecalculator.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "German TVöD public-service salary calculator: gross to net by pay group, level and part-time hours, with the 2026 pay table.",
+    "featured": false,
+    "name": "TVöD Rechner",
+    "pricing": "Free",
+    "url": "https://tvod.calclytools.com"
   },
   {
     "category": "Developer Tools",
@@ -293,7 +333,15 @@
     "featured": false,
     "name": "Utiluna",
     "pricing": "Free",
-    "url": "https://utiluna.com/" }, { "category": "Calculator Tools", "description": "Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up.", "featured": false, "name": "ToolsQSSQ", "pricing": "Free", "url": "https://toolsqssq.com"
+    "url": "https://utiluna.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up.",
+    "featured": false,
+    "name": "ToolsQSSQ",
+    "pricing": "Free",
+    "url": "https://toolsqssq.com"
   },
   {
     "name": "Board Feet Calculator Pro",
@@ -408,6 +456,22 @@
     "url": "https://berekenmijncijfer.nl/"
   },
   {
+    "category": "Education Tools",
+    "description": "Spanish grade calculator: weighted averages, simple averages and the grade you need on your final exam, for 12 Spanish-speaking countries.",
+    "featured": false,
+    "name": "Calculadora de Notas",
+    "pricing": "Free",
+    "url": "https://calculadoradenotas.net/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Convert exam points to grades for Switzerland and Germany, with rounding options and points needed for your target grade.",
+    "featured": false,
+    "name": "Notenrechner",
+    "pricing": "Free",
+    "url": "https://notenrechner.app/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -456,11 +520,35 @@
     "url": "https://toolsvato.com"
   },
   {
+    "category": "Productivity Tools",
+    "description": "66 free creator and seller tools: username, caption, hashtag and business name generators plus pricing calculators, no sign-up.",
+    "featured": false,
+    "name": "Klikora",
+    "pricing": "Free",
+    "url": "https://klikora.pages.dev"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
     "featured": false,
     "name": "Destiny Matrix Calculator",
     "pricing": "Free",
     "url": "https://freedestinymatrixcalculator.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27.",
+    "featured": false,
+    "name": "PakCalcHub",
+    "pricing": "Free",
+    "url": "https://pakcalchub.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "76 free construction calculators for concrete, lumber, paint, tile and fencing, each showing its formula and a worked example.",
+    "featured": false,
+    "name": "CalcWorks",
+    "pricing": "Free",
+    "url": "https://getcalcworks.com"
   }
 ]

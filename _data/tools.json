@@ -40,6 +40,30 @@
     "url": "https://shapeofmyface.com/"
   },
   {
+    "category": "Image Tools",
+    "description": "Convert PNG, JPG, WebP, HEIC and PDF files directly in your browser with no uploads, no sign-up and size-target options.",
+    "featured": false,
+    "name": "ConvertPNG2JPG",
+    "pricing": "Free",
+    "url": "https://convertpng2jpg.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Merge up to 20 images vertically, horizontally or in a grid and export PNG, JPG or WebP, entirely in your browser.",
+    "featured": false,
+    "name": "Image Merger",
+    "pricing": "Free",
+    "url": "https://imagemerger.org"
+  },
+  {
+    "category": "Image Tools",
+    "description": "51 free image tools that run in your browser: compress to exact KB sizes, resize, crop, convert and remove backgrounds, no uploads.",
+    "featured": false,
+    "name": "ImgFlowTools",
+    "pricing": "Free",
+    "url": "https://www.imgflowtools.com/"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -86,6 +110,46 @@
     "name": "CalcDial",
     "pricing": "Free",
     "url": "https://calcdial.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Italian net salary calculator that converts gross annual pay (RAL) to monthly take-home using 2026 IRPEF, INPS and regional tax rules.",
+    "featured": false,
+    "name": "Calconetto",
+    "pricing": "Free",
+    "url": "https://calconetto.com"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free compound interest calculator with monthly contributions, compounding frequency choices, a yearly growth table and CSV export.",
+    "featured": false,
+    "name": "CalcMyCompound",
+    "pricing": "Free",
+    "url": "https://www.calcmycompound.com/en/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free VAT calculator, EU invoice generator and tax tools for freelancers, using real 2026 rates for 30 countries, no sign-up.",
+    "featured": false,
+    "name": "Eutaxflow",
+    "pricing": "Free",
+    "url": "https://eutaxflow.com"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free US take-home pay calculator for all 50 states: federal and state tax, Social Security and Medicare, runs in your browser.",
+    "featured": false,
+    "name": "Paycheck Pulse",
+    "pricing": "Free",
+    "url": "https://mypaycheckpulse.online"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free freelancer tools: hourly rate and project quote calculator, lead leak estimator and resume bullet checker, no sign-up.",
+    "featured": false,
+    "name": "Free Freelancer Tools",
+    "pricing": "Free",
+    "url": "https://faasss.github.io/faasss/tools/"
   },
   {
     "category": "Developer Tools",
@@ -168,6 +232,14 @@
     "url": "https://www.onlinenotepad.tools/en"
   },
   {
+    "category": "Writing Tools",
+    "description": "Copy 3,800+ symbols and 3,953+ emojis with one click, or find Windows alt codes and Mac shortcuts for any character.",
+    "featured": false,
+    "name": "How To Type Any Symbol",
+    "pricing": "Free",
+    "url": "https://howtotypeanysymbol.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -190,6 +262,22 @@
     "name": "HTML Viewer",
     "pricing": "Free",
     "url": "https://htmlviewer.tools/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Check whether code was likely written by AI or a human, with a published blind-test accuracy and methodology page.",
+    "featured": false,
+    "name": "DetectCodeAI",
+    "pricing": "Freemium",
+    "url": "https://detectcodeai.com/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "12 free SEO tools in your browser: SEO audit checker, keyword density, meta tag, sitemap and schema generators, no sign-up.",
+    "featured": false,
+    "name": "SEO Tools by SEOService.pk",
+    "pricing": "Free",
+    "url": "https://www.seoservice.pk/seo-tools.html"
   },
   {
     "name": "Filenoodle",
@@ -222,6 +310,14 @@
     "name": "Utiluna",
     "pricing": "Free",
     "url": "https://utiluna.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free calculators for take-home pay in 8 countries, freelance rates, seller fees, loans, mortgages and everyday math. No sign-up.",
+    "featured": false,
+    "name": "ToolsQSSQ",
+    "pricing": "Free",
+    "url": "https://toolsqssq.com"
   },
   {
     "name": "Board Feet Calculator Pro",
@@ -264,6 +360,46 @@
     "url": "https://theyieldgrid.com/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Convert hours and minutes to decimal hours for payroll and invoices, reverse decimal values, or total a whole list in your browser.",
+    "featured": false,
+    "name": "Time to Decimal",
+    "pricing": "Free",
+    "url": "https://timetodecimals.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free India-focused calculators for GST, EMI, SIP, PPF, attendance and age, plus PDF and media utilities that run locally in your browser.",
+    "featured": false,
+    "name": "Tulyro",
+    "pricing": "Free",
+    "url": "https://tulyro.online"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed.",
+    "featured": false,
+    "name": "Calcly",
+    "pricing": "Free",
+    "url": "https://calclytools.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free percentage calculator for percentages, percent change, discounts and tips, showing the formula with your numbers. No sign-up.",
+    "featured": false,
+    "name": "PercentEase",
+    "pricing": "Free",
+    "url": "https://percentease.com/en/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser toolbox for PDF and image tasks, writing, unit conversion, JSON formatting and developer utilities.",
+    "featured": false,
+    "name": "GoodDo Tools",
+    "pricing": "Free",
+    "url": "https://tools.gooddo.net/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free exact radical simplifier for square and cube roots, showing step-by-step working and factor trees.",
     "featured": false,
@@ -272,11 +408,99 @@
     "url": "https://simplifyradicalscalculator.com/"
   },
   {
+    "category": "Education Tools",
+    "description": "Paste notes to generate practice quizzes and flashcards with explanations; free plan includes three generations a day with no sign-up.",
+    "featured": false,
+    "name": "QuizFromText",
+    "pricing": "Freemium",
+    "url": "https://quizfromtext.com"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free career test based on the Holland Code (RIASEC): answer 20 questions and get your interest code and matching careers, no account.",
+    "featured": false,
+    "name": "RoleUSA",
+    "pricing": "Free",
+    "url": "https://roleusa.com"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Dutch grade calculator: convert points to a 1-10 grade for school tests or central exams using the official CvTE N-term formula.",
+    "featured": false,
+    "name": "BerekenMijnCijfer",
+    "pricing": "Free",
+    "url": "https://berekenmijncijfer.nl/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Spanish grade calculator: weighted averages, simple averages and the grade you need on your final exam, for 12 Spanish-speaking countries.",
+    "featured": false,
+    "name": "Calculadora de Notas",
+    "pricing": "Free",
+    "url": "https://calculadoradenotas.net/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Convert exam points to grades for Switzerland and Germany, with rounding options and points needed for your target grade.",
+    "featured": false,
+    "name": "Notenrechner",
+    "pricing": "Free",
+    "url": "https://notenrechner.app/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
     "name": "RozKaTool",
     "pricing": "Free",
     "url": "https://asaantools.pages.dev/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser tests for reaction time, click speed and mouse performance, with personal bests saved on your device and no sign-up.",
+    "featured": false,
+    "name": "Reaction Time Hub",
+    "pricing": "Free",
+    "url": "https://reactiontimehub.com"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free PDF, image and developer tools that run entirely in your browser: merge, compress, convert, format JSON and more without uploads.",
+    "featured": false,
+    "name": "FileMate Tools",
+    "pricing": "Freemium",
+    "url": "https://filemate.tools"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Secret Santa name picker: add participants, draw once and share one group link so each person sees only who they buy for.",
+    "featured": false,
+    "name": "Merry Tools Secret Santa Draw",
+    "pricing": "Free",
+    "url": "https://mahinm229.github.io/merry-christmas-tools/tools/secret-santa.html"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "296 free online tools and games: image converters, calculators, text, PDF and developer tools that run in your browser, no sign-up.",
+    "featured": false,
+    "name": "Vimzify",
+    "pricing": "Free",
+    "url": "https://vimzify.com"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free calculators, PDF and image converters, generators and developer tools with no signup, no watermark and no daily limits.",
+    "featured": false,
+    "name": "ToolsVato",
+    "pricing": "Free",
+    "url": "https://toolsvato.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
+    "featured": false,
+    "name": "Destiny Matrix Calculator",
+    "pricing": "Free",
+    "url": "https://freedestinymatrixcalculator.com"
   }
 ]

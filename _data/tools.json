@@ -72,6 +72,22 @@
     "url": "https://inkpopai.com/ai-coloring-page-generator"
   },
   {
+    "category": "Image Tools",
+    "description": "Free image compressor that runs in the browser — shrink JPG, PNG and WebP photos without uploading them anywhere.",
+    "featured": false,
+    "name": "Image Compressor",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/image-compressor/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Preview GPS and camera metadata, then remove metadata from JPEG and PNG photos in the browser without uploading them.",
+    "featured": false,
+    "name": "Kitnuv EXIF Remover",
+    "pricing": "Free",
+    "url": "https://kitnuv.com/en/remove-exif.html"
+  },
+  {
     "category": "Finance Tools",
     "description": "Work out a selling price that covers costs and marketplace fees and reaches a target margin.",
     "featured": false,
@@ -176,6 +192,30 @@
     "url": "https://tvod.calclytools.com"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free PTA mobile tax calculator for Pakistan — duty, sales tax, levy and income tax on imported phones by USD price.",
+    "featured": false,
+    "name": "PTA Tax Calculator",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/pta-tax-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Estimates eBay selling fees, net profit, margin and break-even price for US, UK and German sellers using free manual inputs.",
+    "featured": false,
+    "name": "SoldFetch eBay Fee & Profit Calculator",
+    "pricing": "Free",
+    "url": "https://soldfetch.com/tools/ebay-fee-profit-calculator"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free eBay, Etsy and Amazon FBA fee and profit calculator for US and UK sellers.",
+    "featured": false,
+    "name": "FeeCalc",
+    "pricing": "Free",
+    "url": "https://feecalculator.github.io/fee-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -264,6 +304,30 @@
     "url": "https://howtotypeanysymbol.com/"
   },
   {
+    "category": "Writing Tools",
+    "description": "Free CV maker with six styles and optional photo — download your CV as PDF or Word, no signup.",
+    "featured": false,
+    "name": "CV Maker",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/cv-maker/"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Free Roman Urdu to Urdu converter — type in Roman Urdu and get Urdu script instantly, with copy button.",
+    "featured": false,
+    "name": "Roman Urdu to Urdu Converter",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/roman-urdu-to-urdu-converter/"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Free marriage biodata maker, invitation cards, resume and CV builder in English, Hindi and Marathi, with HD PNG and A4 PDF downloads and no sign-up.",
+    "featured": false,
+    "name": "SaathBio",
+    "pricing": "Free",
+    "url": "https://saathbio.com/"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -310,6 +374,14 @@
     "name": "500Toolbox JSON Formatter",
     "pricing": "Free",
     "url": "https://www.500toolbox.com/tools/developer/json-formatter"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free online tools and apps hub that runs in your browser, with no sign-up, install or subscription.",
+    "featured": false,
+    "name": "FreeWebApp",
+    "pricing": "Free",
+    "url": "https://freewebapp.pages.dev/"
   },
   {
     "name": "Filenoodle",
@@ -480,6 +552,30 @@
     "url": "https://notenrechner.app/"
   },
   {
+    "category": "Education Tools",
+    "description": "Free board percentage calculator for Pakistani students — Matric and FSc marks, old and new IBCC grading, marks to percentage chart.",
+    "featured": false,
+    "name": "Board Percentage Calculator",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/percentage-calculator/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free test paper maker for teachers — paste questions, get a formatted paper with MCQ bubble sheet, Urdu and English.",
+    "featured": false,
+    "name": "Test Paper Maker",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/test-maker/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free school syllabus maker — build class-wise syllabuses with subjects and units, download as PDF or Word.",
+    "featured": false,
+    "name": "Syllabus Maker",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/syllabus-maker/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -536,6 +632,38 @@
     "url": "https://klikora.pages.dev"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free QR code generator — turn links, text or WiFi details into a downloadable QR code in the browser.",
+    "featured": false,
+    "name": "QR Code Generator",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/qr-code-generator/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Collection of 1,055 free browser tools including calculators, converters, text tools, generators, SEO helpers and image tools, with no signup required.",
+    "featured": false,
+    "name": "MuseTool",
+    "pricing": "Free",
+    "url": "https://musetool.online/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Turns any file into a link that recipients open without an account, with a QR code; free up to 10 MB, paid plans from $1.25/month.",
+    "featured": false,
+    "name": "FileToLink",
+    "pricing": "Freemium",
+    "url": "https://filetolink.app/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free browser tools for YouTube creators, including channel analysis, tag generation, thumbnail helpers, and video, audio and image converters without signup.",
+    "featured": false,
+    "name": "YToolkit",
+    "pricing": "Free",
+    "url": "https://ytoolkit.app/"
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device.",
     "featured": false,
@@ -590,6 +718,78 @@
     "name": "ProjectBuildCalc",
     "pricing": "Free",
     "url": "https://projectbuildcalc.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "303 free online tools that run entirely in your browser — word games, calculators, converters and generators, with no sign-up.",
+    "featured": false,
+    "name": "WordToolNest",
+    "pricing": "Free",
+    "url": "https://wordtoolnest.top"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free concrete calculator for slabs, footings and columns. Shows cubic yards, bag counts and an estimate, not a formal quote.",
+    "featured": false,
+    "name": "CalcRuler",
+    "pricing": "Free",
+    "url": "https://calcruler.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free electricity bill calculator for Pakistan — residential tariff, FCA, GST and surcharges, estimated monthly bill in rupees.",
+    "featured": false,
+    "name": "Electricity Bill Calculator Pakistan",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/electricity-bill-calculator/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free Zakat calculator for Pakistan — 2.5% on cash, gold and silver above nisab, with current gold and silver rates.",
+    "featured": false,
+    "name": "Zakat Calculator",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/zakat-calculator/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Collection of free online calculators, converters, generators and text tools that run in the browser with no sign-up.",
+    "featured": false,
+    "name": "ToolNest Zone",
+    "pricing": "Free",
+    "url": "https://toolnestzone.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free adult BMI calculator that shows your BMI, WHO category, where it sits on the scale and a healthy weight range. No sign-up.",
+    "featured": false,
+    "name": "BMI Calc Now",
+    "pricing": "Free",
+    "url": "https://www.bmicalcnow.com/en/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free online TI-84 style graphing calculator for plotting functions, zeros, intersections, tables, statistics, regressions and matrices without signup.",
+    "featured": false,
+    "name": "TI-84 Calculator Online",
+    "pricing": "Free",
+    "url": "https://ti84calculator.app/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Checks whether shopping is within the duty-free allowance on arrival in Korea, the US, Japan, Australia or the EU, and estimates the duty and tax.",
+    "featured": false,
+    "name": "DutyCheck",
+    "pricing": "Free",
+    "url": "https://thinklab898-bit.github.io/10-duty-calculator/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate roof pitch (X/12), angle in degrees, slope percentage, multiplier, rafter length, and roof square footage with an interactive diagram.",
+    "featured": false,
+    "name": "RoofPitchLab — Roof Pitch Calculator",
+    "pricing": "Free",
+    "url": "https://roofpitchcalculator.app/"
   },
   {
     "category": "Travel Tools",

@@ -1443,6 +1443,158 @@
     "featured": false
   },
   {
+    "name": "Crisplo US Tariff Audit",
+    "url": "https://crisplo.com/free-us-tariff-audit",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Audit US carrier duty invoices locally, splitting customs duty from FedEx, DHL, UPS and USPS surcharges to flag disputable overcharges.",
+    "featured": false
+  },
+  {
+    "name": "FlipMarginCalc",
+    "url": "https://flipmargincalc.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Compare marketplace seller fees, net profit and reverse pricing across eBay, Etsy, Amazon, Stripe, Depop, Mercari and Poshmark free.",
+    "featured": false
+  },
+  {
+    "name": "PayoutZero",
+    "url": "https://effe88.github.io/payoutzero/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Convert Etsy, Shopify, Amazon and Stripe CSVs into QuickBooks and Xero journals offline in your browser, with a free one-period export.",
+    "featured": false
+  },
+  {
+    "name": "VisualNest Invoice Generator",
+    "url": "https://visualnest.si/lab/invoice-generator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Fill in an invoice with your logo, tax, discount and currency, then print it or save it as PDF free.",
+    "featured": false
+  },
+  {
+    "name": "Zestify Stripe Fee Calculator",
+    "url": "https://zestify7.online/stripe-fee-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate Stripe domestic, international and currency-conversion fees, ACH caps and reverse gross-up invoice amounts locally in your browser, free.",
+    "featured": false
+  },
+  {
+    "name": "CAMTrueUp",
+    "url": "https://effe88.github.io/camtrueup/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Audit commercial NNN CAM reconciliations and tenant overcharges locally from ledger CSV files, with a free interactive audit and sample data.",
+    "featured": false
+  },
+  {
+    "name": "Billsmith",
+    "url": "https://billsmith.app/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Make free PDF invoices, estimates and receipts in your browser with UK VAT and CIS or US sales tax handled.",
+    "featured": false
+  },
+  {
+    "name": "TakeHomio",
+    "url": "https://takehomio.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free US paycheck calculators for all 50 states with 2027 federal and state tax tables, take-home guides and salary rankings.",
+    "featured": false
+  },
+  {
+    "name": "Calculadora gratuita de cobranzas (Kit Express)",
+    "url": "https://project30978.websitepublisher.ai/diagnostico-cobranzas.html",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Spanish-language calculator for outstanding invoice balances and receivables aging in the browser, without registration or uploading your business data.",
+    "featured": false
+  },
+  {
+    "name": "Aussie Pay Calculator",
+    "url": "https://aussiepaycalculator.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Australian salary and wage calculator estimating take-home pay with income tax, superannuation, HELP debt and Medicare levy for 2026-27.",
+    "featured": false
+  },
+  {
+    "name": "MarginFee",
+    "url": "https://marginfee.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free no-signup calculators for Amazon, Etsy, eBay, Shopify, Stripe and PayPal fees, net profit and margin per sale.",
+    "featured": false
+  },
+  {
+    "name": "SalaryCalculator Malaysia",
+    "url": "https://mysalarycalculator.my/payroll-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Malaysia payroll calculator estimating employee net pay and total employer cost with EPF, SOCSO, EIS, PCB and overtime.",
+    "featured": false
+  },
+  {
+    "name": "RIC Forex Trading Calculators",
+    "url": "https://ricforex.com/en/calculators.html",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Three browser calculators for forex position size, gain needed to recover from drawdown, and cost of a profit-share fee.",
+    "featured": false
+  },
+  {
+    "name": "MarjHesap",
+    "url": "https://marjhesap.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Turkish calculators for marketplace profit, net salary, VAT, loans, rent, severance pay and road tolls using official rates.",
+    "featured": false
+  },
+  {
+    "name": "DSCR Calculator",
+    "url": "https://usecoverline.com/calculators/dscr-worksheet/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Debt service coverage ratio calculator comparing property rent against principal, interest, taxes, insurance and HOA dues, without signup.",
+    "featured": false
+  },
+  {
+    "name": "DSCR Max Loan Calculator",
+    "url": "https://usecoverline.com/calculators/dscr-max-loan/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Work backwards from rent and required DSCR ratio to the largest loan, purchase price supported and cash needed.",
+    "featured": false
+  },
+  {
+    "name": "RektCalc",
+    "url": "https://rektcalc.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free crypto futures calculator for liquidation price, position sizing, profit and loss, and funding rates across major exchanges.",
+    "featured": false
+  },
+  {
+    "name": "Hard Money Loan Calculator",
+    "url": "https://usecoverline.com/calculators/hard-money-loan/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Size a flip loan with points, fees and interest to see all-in annual cost and cash the deal needs.",
+    "featured": false
+  },
+  {
+    "name": "Amazon VAT Auditor",
+    "url": "https://amazon-vat.metamirror.club/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Chrome extension auditing missing Amazon EU and UK VAT invoices, exporting PDF ZIP archives and four-sheet Excel summaries locally.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1672,6 +1824,54 @@
     "category": "AI Tools",
     "pricing": "Free",
     "description": "Chinese AI tool directory organising websites into step-by-step workflow scene packs for tasks like presentations, videos and short dramas.",
+    "featured": false
+  },
+  {
+    "name": "AI Boyfriend Call",
+    "url": "https://aiboyfriendcall.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Talk with fictional AI boyfriend characters by voice or text in your browser, starting with a free thirty-second call, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Free AI Video Call",
+    "url": "https://aivideocall.org/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Make browser-based AI voice and video calls with preset companions, camera off by default, including a free daily thirty-second voice call.",
+    "featured": false
+  },
+  {
+    "name": "TranslateByVoice",
+    "url": "https://translatebyvoice.com/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Browser voice translator for 70+ languages with dual-microphone conversation mode, voice notes and live rooms, usable without signing up.",
+    "featured": false
+  },
+  {
+    "name": "Shuka Planet AI Subscription Price Widget",
+    "url": "https://shukaplanet.com/embed/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Embeddable price widget showing the daily ChatGPT Plus subscription market median, sample size, price range and disclosed own-store price.",
+    "featured": false
+  },
+  {
+    "name": "Collective AI Tools",
+    "url": "https://collectiveai.tools",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Searchable open index of AI tools and MCP servers with categories, leaderboard, pricing labels and a natural-language tool finder.",
+    "featured": false
+  },
+  {
+    "name": "APICostCalc",
+    "url": "https://apicostcalc.com/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Compare LLM API pricing across OpenAI, Anthropic, Google and other providers by token usage, requests and monthly volume.",
     "featured": false
   },
   {
@@ -2524,6 +2724,38 @@
     "featured": false
   },
   {
+    "name": "RowLatch Free CSV Pre-Flight Checker",
+    "url": "https://rowlatch.crisplo.com/free-csv-check",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Check Shopify and WooCommerce CSV or Excel catalogs locally for barcode corruption, duplicate SKUs and price typos before importing them.",
+    "featured": false
+  },
+  {
+    "name": "Wix Blog Export Converter",
+    "url": "https://prometheus-maker.github.io/wix-blog-export/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Convert a Wix blog RSS feed into a WordPress WXR file, Markdown ZIP or CSV directly in your browser, free.",
+    "featured": false
+  },
+  {
+    "name": "APK Analyzer",
+    "url": "https://www.toolsofweb.com/tools/dev/apk-analyzer",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Inspect an APK in your browser for permissions, exported components, deep links, signer fingerprint and decoded AndroidManifest, with nothing uploaded.",
+    "featured": false
+  },
+  {
+    "name": "ACRDraft",
+    "url": "https://acrdraft.crisplo.com/",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Local-first WCAG 2.1 Level A and AA accessibility auditor with 50-criterion manual verification workbench and watermarked preview exports.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2964,6 +3196,54 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Compress PDFs to exact target sizes, merge, split and convert documents entirely in your browser, with no uploads or sign-up.",
+    "featured": false
+  },
+  {
+    "name": "InstantPDF",
+    "url": "https://www.instantpdf.net/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Merge, split, rotate, crop, watermark and convert PDFs with eighteen free browser tools, no sign-up and no watermarks added.",
+    "featured": false
+  },
+  {
+    "name": "PDFKnot",
+    "url": "https://pdfknot.me",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser PDF toolkit with seventy-seven tools for merging, splitting, compressing, converting, signing and editing PDFs locally without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Fyleo",
+    "url": "https://getfyleo.com",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser PDF and file tools to combine, split, compress, convert, sign, watermark and redact documents without uploading files.",
+    "featured": false
+  },
+  {
+    "name": "ToolConv",
+    "url": "https://toolconv.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Fifty free local-first browser utilities for PDF, image, spreadsheet, developer data and unit conversion, with no sign-up or watermarks.",
+    "featured": false
+  },
+  {
+    "name": "CivicReflow",
+    "url": "https://civicreflow.crisplo.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Browser-local ADA Title II PDF accessibility triage that reflows simple documents into semantic HTML5 or WordPress Gutenberg blocks.",
+    "featured": false
+  },
+  {
+    "name": "SignLane",
+    "url": "https://signlane.runlocaltools.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Fill PDF forms, add signatures and dates, permanently redact text, and merge, split or compress PDFs entirely in-browser.",
     "featured": false
   },
   {
@@ -3665,6 +3945,14 @@
     "featured": false
   },
   {
+    "name": "Click Counter Now – Tally Chart Maker",
+    "url": "https://clickcounternow.com/tally-chart/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Record a class vote, group tally marks by five, check totals, and print or save the completed tally chart.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -4058,6 +4346,30 @@
     "featured": false
   },
   {
+    "name": "Europe Strike Calendar",
+    "url": "https://esim.feivora.com/en/europe-strike-calendar/",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Subscribe to European train, metro and airport strike updates for your city in iPhone, Google or Outlook calendar apps.",
+    "featured": false
+  },
+  {
+    "name": "SpeediDash",
+    "url": "https://speedidash.com/",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Browser GPS speedometer showing live speed in km/h, mph or knots, with dial, digital, map and mirrored head-up display views.",
+    "featured": false
+  },
+  {
+    "name": "Routenplaner NZ Asien",
+    "url": "https://croupier-nz-asien.github.io/nz-asien-route/",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Route planner for New Zealand and Southeast Asia: build map routes with places, season colours, must-sees, budget, timing and checklist.",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
@@ -4231,6 +4543,38 @@
     "category": "Design Tools",
     "pricing": "Free",
     "description": "Fullscreen colour palette and gradient generator with harmonies, contrast checks, saved palettes and CSS, JSON and PNG export.",
+    "featured": false
+  },
+  {
+    "name": "VTTSmith Tabletop Token Maker",
+    "url": "https://vttsmith.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Create tabletop RPG tokens in your browser with fantasy borders, transparent PNG export, Foundry VTT ZIP packs and printable standee sheets.",
+    "featured": false
+  },
+  {
+    "name": "LAVITTO Flooring Visualiser",
+    "url": "https://lavitto.com.au/colours/visualiser",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Preview thirty-two hybrid and laminate flooring colours in your own room photo with automatic floor detection and adjustable board direction.",
+    "featured": false
+  },
+  {
+    "name": "FontsGenOnline",
+    "url": "https://fontsgenonline.com/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Generate fancy text in 150+ font styles per tool for social posts and names, then copy, paste or download PNG.",
+    "featured": false
+  },
+  {
+    "name": "AdPack Meta Ad Size & Safe-Zone Spec Checker",
+    "url": "https://adpack.crisplo.com/free-meta-ad-size-spec-checker",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Check Meta Feed, Stories and Reels ad dimensions and aspect ratios, and preview UI safe zones on local images privately.",
     "featured": false
   },
   {
@@ -6203,6 +6547,214 @@
     "featured": false
   },
   {
+    "name": "BaZi Field Notes",
+    "url": "https://bazi-field-notes.vercel.app",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Calculate a BaZi Four Pillars chart in plain English, with free Day Master, Five Elements balance and compatibility teaser tools.",
+    "featured": false
+  },
+  {
+    "name": "MakerCalcly",
+    "url": "https://makercalcly.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free pricing calculators for makers selling 3D prints, resin and laser work, covering material costs, marketplace fees and profit margins.",
+    "featured": false
+  },
+  {
+    "name": "Rounding Solver",
+    "url": "https://roundingsolver.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Round decimals, whole numbers and large numbers to any place value instantly in your browser, free with no registration required.",
+    "featured": false
+  },
+  {
+    "name": "Yangzi Floor 20GP Loading Calculator",
+    "url": "https://en.yzwood.com/guides/flooring-container-loading",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate flooring quantities per twenty-foot shipping container and compare landed costs using carton dimensions, freight rates and supplier quotes.",
+    "featured": false
+  },
+  {
+    "name": "Yangzi Floor Budget Calculator",
+    "url": "https://www.yzwood.com/guides/flooring-budget",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "A Chinese-language calculator for estimating flooring budgets, material waste and installation costs, with side-by-side comparisons of two supplier quotes.",
+    "featured": false
+  },
+  {
+    "name": "Rafter Calculator",
+    "url": "https://gravnest.com/tools/rafter-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate rafter length, roof angle, rise, hip rafter length, board count and material cost from span, run and pitch.",
+    "featured": false
+  },
+  {
+    "name": "Steps to Miles Calculator",
+    "url": "https://steptomilescalculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert steps to miles or kilometers using your height or step length, and calculate walking time for any distance free.",
+    "featured": false
+  },
+  {
+    "name": "Toolesh Simple Interest Calculator",
+    "url": "https://toolesh.com/simple-interest-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate simple interest from principal, annual rate and time period, with final total and year-by-year breakdown shown instantly.",
+    "featured": false
+  },
+  {
+    "name": "PlanMyPour",
+    "url": "https://planmypour.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free DIY material calculators for concrete, gravel, mulch and asphalt, giving cubic yards, bags, tons and cost with waste allowance.",
+    "featured": false
+  },
+  {
+    "name": "CalcuSolved",
+    "url": "https://calcusolved.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculators for money, math, health, travel, home and selling, searchable by category with everyday quick-answer tools.",
+    "featured": false
+  },
+  {
+    "name": "HVACSeek Heat Pump Installation Cost Calculator",
+    "url": "https://hvacseek.com/calculators/heat-pump-installation-cost/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Budget a ducted or ductless heat pump installation by capacity, zone count or your own installer quote, in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Free TI-84 Calculator",
+    "url": "https://freeti84calculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Browser-based TI-84 Plus CE style graphing calculator simulator for algebra, calculus and statistics, with no download or signup required.",
+    "featured": false
+  },
+  {
+    "name": "Practical Digital Studio Free Calculators",
+    "url": "https://website-automation.dgrant22.workers.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Ten free browser calculators for freelancers covering hourly rates, project profit, scope creep, change orders and fixed-price project pricing.",
+    "featured": false
+  },
+  {
+    "name": "Missed Call Cost Calculator",
+    "url": "https://aivoicesys.com/missed-call-cost-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate monthly and yearly revenue at risk from missed calls using your call volume, average job value and close rate.",
+    "featured": false
+  },
+  {
+    "name": "EU Packaging EPR & LUCID Weight Checker",
+    "url": "https://tareledger.crisplo.com/free-eu-packaging-check",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Check EU packaging weights and LUCID/EPR compliance gaps locally in your browser from a store CSV or Excel export.",
+    "featured": false
+  },
+  {
+    "name": "Pixel to Inches Converter",
+    "url": "https://gravnest.com/tools/pixel-to-inches-converter",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert pixels to inches at any PPI, check print size and paper fit, preview cropping and export a size card.",
+    "featured": false
+  },
+  {
+    "name": "Adii Digital Calculator",
+    "url": "https://adiidigital.site",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free concrete calculators for slabs, driveways, patios and footings, estimating cubic yards, bag counts, materials and project cost.",
+    "featured": false
+  },
+  {
+    "name": "RechnerKlar",
+    "url": "https://rechnerklar-de.vercel.app",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Thirty free German calculators for salary, taxes, loans and family benefits with 2026 values, formulas and worked examples included.",
+    "featured": false
+  },
+  {
+    "name": "RoofSums",
+    "url": "https://roofsums.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free roofing and exterior calculators for roof pitch, shingles, metal roof cost, gutters, rafter spacing and ventilation, without signup.",
+    "featured": false
+  },
+  {
+    "name": "Elusive Innovations Savings Calculator",
+    "url": "https://www.elusiveinnovations.nl/en/savings-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate annual hours and labour costs for a recurring manual task using team size, weekly hours, working weeks and hourly cost.",
+    "featured": false
+  },
+  {
+    "name": "Dates and Hours",
+    "url": "https://datesandhours.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free date and time calculators for days from today, days between dates, hours worked, time cards and holiday countdowns.",
+    "featured": false
+  },
+  {
+    "name": "Glass Area Calculator by Tint & Screen",
+    "url": "https://tintandscreen.co.za/window-tinting-prices/#measure-glass",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter pane widths and heights in millimetres and the number of each size to estimate total glass area.",
+    "featured": false
+  },
+  {
+    "name": "Elecart Overtime Calculator",
+    "url": "https://elecart.us/tools/overtime-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free overtime calculator working out time-and-a-half and double-time pay per week from your hourly rate and hours worked.",
+    "featured": false
+  },
+  {
+    "name": "OvertimeKit",
+    "url": "https://overtimekit.pages.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "US overtime pay calculator covering FLSA time-and-a-half, state daily-overtime rules, blended rates and 2026 no-tax-on-overtime deduction.",
+    "featured": false
+  },
+  {
+    "name": "Chalk & Rule Cleaning Quote Calculator",
+    "url": "https://chalkandrule.com/cleaning-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Create Good, Better and Best cleaning quotes from square footage, rooms, visit frequency, add-ons, tax and recurring discounts.",
+    "featured": false
+  },
+  {
+    "name": "Güneş Paneli Maliyeti",
+    "url": "https://gunespanelimaliyeti.com/#hesap",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Turkish calculator estimating solar panel system size, installation cost, annual savings and payback by province and electricity use.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -6664,6 +7216,22 @@
     "featured": false
   },
   {
+    "name": "phpBB Web Discord Timestamp Generator",
+    "url": "https://www.phpbbweb.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Turn a date, time and time zone into Discord timestamp codes in all seven formats, with a live preview.",
+    "featured": false
+  },
+  {
+    "name": "Dopamine Fortune Korean Personality Test",
+    "url": "https://treo66243-ctrl.github.io/dopamine-test/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Korean-language ten-question personality fortune test about daily dopamine habits, with five result types and a shareable result card.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -6866,6 +7434,30 @@
     "featured": false
   },
   {
+    "name": "VisualNest Schema Generator",
+    "url": "https://visualnest.si/lab/schema-generator",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Generate JSON-LD schema markup and an llms.txt file from a form in your browser, then copy code to your website.",
+    "featured": false
+  },
+  {
+    "name": "Toolesh Slug Generator",
+    "url": "https://toolesh.com/slug-generator/",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Convert titles into clean SEO-friendly URL slugs instantly in your browser, with bulk mode, stop-word removal and text download.",
+    "featured": false
+  },
+  {
+    "name": "LaunchYay website check",
+    "url": "https://launchyay.com/check",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Check what link previews, Google and AI tools get from your page, and see what to fix before launching.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -7023,6 +7615,30 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Shape 274 free CC0 retro game sound presets with pitch and bitcrush controls, then export WAV files or ZIP packs.",
+    "featured": false
+  },
+  {
+    "name": "Suno Music Download WAV & MP3 Converter",
+    "url": "https://www.sunomusicdownload.com/suno-wav-downloader",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Export public Suno songs or local audio files as uncompressed sixteen-bit WAV or MP3 directly in your browser, free.",
+    "featured": false
+  },
+  {
+    "name": "Song Mashup Maker",
+    "url": "https://song-mashup-maker.com/",
+    "category": "Audio Tools",
+    "pricing": "Freemium",
+    "description": "Mix two MP3 or WAV files in your browser, adjusting tempo, pitch, level and start offsets, with overlay or sequential playback.",
+    "featured": false
+  },
+  {
+    "name": "SoundTestBox",
+    "url": "https://soundtestbox.com/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Free browser audio tests for speakers, headphones, left-right channels, surround, bass and microphones, plus tone and noise generators.",
     "featured": false
   },
   {
@@ -7570,6 +8186,78 @@
     "featured": false
   },
   {
+    "name": "Fullscreen Text",
+    "url": "https://full-screen.app/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Type a short message and display it as large readable fullscreen text on phones, tablets, laptops or event screens instantly.",
+    "featured": false
+  },
+  {
+    "name": "VisualNest Email Signature Generator",
+    "url": "https://visualnest.si/lab/email-signature-generator",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Fill in your details, choose a style and copy a text-based email signature for Gmail, Outlook or Apple Mail without account.",
+    "featured": false
+  },
+  {
+    "name": "VisualNest QR Code Generator",
+    "url": "https://visualnest.si/lab/qr-code-generator",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Create QR codes for links, Wi-Fi, WhatsApp and contact cards in your browser, with PNG and SVG downloads, no account.",
+    "featured": false
+  },
+  {
+    "name": "Toolify",
+    "url": "https://toolify.cv/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser-based calculators, converters, generators and everyday utilities with no sign-up, including health, finance, text, password, QR and developer tools.",
+    "featured": false
+  },
+  {
+    "name": "Toolesh Invoice Generator",
+    "url": "https://toolesh.com/invoice-generator/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Create professional invoices in your browser with live preview, tax and discount totals, then print or download as PDF free.",
+    "featured": false
+  },
+  {
+    "name": "Skip The Rest",
+    "url": "https://skiptherest.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Describe your team size, need and budget to get ranked small-team software picks with per-team prices and fit reasons.",
+    "featured": false
+  },
+  {
+    "name": "AllTools Online",
+    "url": "https://all-tools-tech.vercel.app/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Hub of 57 free on-device PDF, image, design, developer and utility tools that run in your browser without signup.",
+    "featured": false
+  },
+  {
+    "name": "Altworthy",
+    "url": "https://altworthy.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Compare alternatives to Big Tech apps with sourced facts on ownership, country, self-hosting and free plans, without signing in.",
+    "featured": false
+  },
+  {
+    "name": "GPS Speedometer",
+    "url": "https://www.gpsspeedometer.net/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Live GPS speedometer showing your current speed in the browser, free with no app install or signup required.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -7975,6 +8663,54 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Preview six eyebrow shapes and five shades on a model or your own photo locally in the browser, then export a PNG.",
+    "featured": false
+  },
+  {
+    "name": "YourTool Image Compressor",
+    "url": "https://yourtool.top/image-compressor",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images in your browser with an adjustable quality slider, then download the smaller file without uploading.",
+    "featured": false
+  },
+  {
+    "name": "PixelPress Image Size Checker",
+    "url": "https://pressmypixels.com/image-size-checker",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Check original image dimensions, format and exact byte count against upload requirements without converting or resaving the file itself.",
+    "featured": false
+  },
+  {
+    "name": "PixelPress 20 KB Portrait Resizer",
+    "url": "https://pressmypixels.com/resize-image-to-20kb",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Crop a portrait photo to a specified pixel frame, adjust its position and save a JPEG under twenty thousand bytes.",
+    "featured": false
+  },
+  {
+    "name": "PixelPress 200 KB Photo Comparison",
+    "url": "https://pressmypixels.com/resize-image-to-200kb",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Compare two JPEG exports below two hundred thousand bytes at full resolution and choose which version preserves the details needed.",
+    "featured": false
+  },
+  {
+    "name": "VisualNest Image Compressor",
+    "url": "https://visualnest.si/lab/image-compressor",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress up to thirty JPG, PNG or WebP images at once, set a target size in KB, processed in your browser.",
+    "featured": false
+  },
+  {
+    "name": "UNFCK Compress Image to Exact Size",
+    "url": "https://unfck.site/tools/compress-image-to-size",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress images to an exact target size such as 20KB, 50KB or 100KB, choosing output format in your browser.",
     "featured": false
   },
   {

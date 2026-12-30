@@ -72,6 +72,22 @@
     "featured": false
   },
   {
+    "name": "ProxyVendors Exit IP Check",
+    "url": "https://proxyvendors.com/ip-check",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Check your public exit IP address, geolocation, network ASN, IPv4/IPv6 connectivity and WebRTC leak exposure in browser.",
+    "featured": false
+  },
+  {
+    "name": "LAN Speed Test by file.tc",
+    "url": "https://www.file.tc/lan-speed-test.html",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Measure real transfer speed between two of your own devices over Wi-Fi or cable by pairing them with a QR code.",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -1355,6 +1371,78 @@
     "featured": false
   },
   {
+    "name": "Cálculo España",
+    "url": "https://calculoespana.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free Spanish calculators covering net salary, income tax, mortgages, rent updates, self-employed contributions, severance and unemployment benefits.",
+    "featured": false
+  },
+  {
+    "name": "Tiny Duck Tools",
+    "url": "https://tinyducktools.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free browser calculators and file tools for mortgages, Taiwan take-home pay, currency, compound interest, PDFs and images.",
+    "featured": false
+  },
+  {
+    "name": "CalculatorPlus Mortgage Payment Calculator Canada",
+    "url": "https://www.calculatorplus.ca/tools/mortgage-payment-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Canadian mortgage payment calculator with semi-annual compounding, payment frequencies, term balance and total interest, running in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Free Reseller Profit Calculator",
+    "url": "https://fwq19851986.github.io/reseller-profit-tracker/",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Calculate reseller profit, margin, ROI and break-even price per flip after marketplace fees, shipping and item costs.",
+    "featured": false
+  },
+  {
+    "name": "Appbooks",
+    "url": "https://oktaspot.com/appbooks/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Turn App Store Connect and Google Play earnings reports into double-entry books with CSV, Xero and QuickBooks exports.",
+    "featured": false
+  },
+  {
+    "name": "FD Calculator by EvryNest",
+    "url": "https://evrynest.com/tool/fd-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate fixed deposit maturity amount and interest with quarterly, monthly, half-yearly or yearly compounding, free in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Infinio Tools GSTIN Validator",
+    "url": "https://infiniotools.com/finance/gstin-validator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Check a GSTIN's format and checksum locally in your browser; passing does not confirm current GST registration status.",
+    "featured": false
+  },
+  {
+    "name": "CryptoToolHub",
+    "url": "https://huain12.github.io/cryptotoolhub/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free crypto calculators for profit, DCA, leverage, liquidation, staking and mining, plus live coin prices and crypto news.",
+    "featured": false
+  },
+  {
+    "name": "Cropay Visa VAMP & Chargeback Ratio Calculator",
+    "url": "https://cropay.com/en/guides/chargeback-ratio-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Model monthly Visa VAMP fraud alerts, chargeback ratios and threshold headroom for cross-border payment teams, calculated locally in your browser.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1552,6 +1640,38 @@
     "category": "AI Tools",
     "pricing": "Free",
     "description": "Upload a photo or answer questions to check whether a household bug looks like a cockroach, termite or spider, with published accuracy.",
+    "featured": false
+  },
+  {
+    "name": "VideoTranslator AI SRT Translator",
+    "url": "https://videotranslator.org/tools/srt-translator",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Translate SRT, VTT and ASS subtitle files into many languages while keeping timestamps; larger files need an account.",
+    "featured": false
+  },
+  {
+    "name": "IsThisImageAI",
+    "url": "https://isthisimageai.io/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Upload a photo or paste an image URL to get an AI-generation verdict, confidence score and explanation, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Unlimited AI Image",
+    "url": "https://unlimitedaiimage.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Generate one watermarked AI image preview daily without sign-up; watermark-free commercial generation requires a paid monthly plan.",
+    "featured": false
+  },
+  {
+    "name": "58q8 (山羊胡导航)",
+    "url": "https://58q8.com/scenes",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Chinese AI tool directory organising websites into step-by-step workflow scene packs for tasks like presentations, videos and short dramas.",
     "featured": false
   },
   {
@@ -1865,6 +1985,22 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Paste a script and read it with adjustable speed and font size, mirror mode, fullscreen and countdown, entirely in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Cursive Creator",
+    "url": "https://cursivecreator.com/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Turn plain text into cursive, glitch, zalgo, tiny and gothic copy-paste text styles instantly in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Korean Review Reply Generator",
+    "url": "https://treo66243-ctrl.github.io/review-generator/",
+    "category": "Writing Tools",
+    "pricing": "Freemium",
+    "description": "Generate Korean customer review reply drafts in polite, friendly or firm tones for small businesses, three free drafts daily.",
     "featured": false
   },
   {
@@ -2332,6 +2468,62 @@
     "featured": false
   },
   {
+    "name": "Data Reconciliation Checker",
+    "url": "https://metricoak.com/tools/data-reconciliation-checker",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare CSV or JSON tables from old and new platforms to find missing rows, changed values and formatting-only differences.",
+    "featured": false
+  },
+  {
+    "name": "Alook OpenCode Config Generator",
+    "url": "https://alook.ai/tools/opencode-config-generator",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Build, lint and convert opencode.json configuration files locally in your browser, including models, agents and MCP server settings.",
+    "featured": false
+  },
+  {
+    "name": "Panawe Subtitle Checker",
+    "url": "https://panawe.com/en/tools/subtitle-checker",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Check subtitle files for reading speed, line length and timing problems in your browser, with nothing uploaded to servers.",
+    "featured": false
+  },
+  {
+    "name": "SDETdojo",
+    "url": "https://sdetdojo.in/tools.html",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Free QA and SDET practice tools for locators, flashcards, readiness checks, live API testing and interview preparation, zero login.",
+    "featured": false
+  },
+  {
+    "name": "Stripe webhook signature debugger",
+    "url": "https://paidcheck.app/tools/stripe-webhook-signature-debugger",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Verify a Stripe webhook signature from signing secret, signature header and raw body, and see common verification failure causes.",
+    "featured": false
+  },
+  {
+    "name": "Spreadsheet Compare",
+    "url": "https://quorumproof.com/tools/spreadsheet-compare/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Compare two Excel, CSV or TSV files by a unique key column to find added, removed and changed rows in your browser.",
+    "featured": false
+  },
+  {
+    "name": "SSL Certificate Decoder & Chain Checker (ToolsOfWeb)",
+    "url": "https://www.toolsofweb.com/tools/dev/certificate-decoder",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Decode SSL/X.509 certificates, chains and CSRs in the browser, check chain order and expiry, and export a corrected fullchain.pem file.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2716,6 +2908,62 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Compress PDFs at three levels with a before-and-after page preview, entirely in your browser without uploading the file anywhere.",
+    "featured": false
+  },
+  {
+    "name": "4Dev JPG to PDF Converter",
+    "url": "https://4dev.net/jpg-to-pdf",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert JPG images into a shareable, printable PDF document directly in your browser without uploading files or signing up.",
+    "featured": false
+  },
+  {
+    "name": "4Dev PDF to Word Converter",
+    "url": "https://4dev.net/pdf-to-word",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert PDF files into editable Word documents preserving layout, fonts, colours, images and tables, without signup or uploads.",
+    "featured": false
+  },
+  {
+    "name": "Merge PDF by EvryNest",
+    "url": "https://evrynest.com/tool/merge-pdf/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Combine multiple PDF files into one document in your browser, reorder pages, and download without uploading files.",
+    "featured": false
+  },
+  {
+    "name": "Tools2Live Edit PDF",
+    "url": "https://tools2live.com/pdf/edit-pdf.html",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Add text to PDFs, white out old text, or true-delete boxed text from the content stream, entirely in your browser.",
+    "featured": false
+  },
+  {
+    "name": "idoai PDF Tools",
+    "url": "https://idoai.cc/en/pdf-tools/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Merge PDFs, extract specific page ranges, or convert PDF pages to PNG and JPG images, entirely in your browser.",
+    "featured": false
+  },
+  {
+    "name": "VisoPDF",
+    "url": "https://visopdf.com",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Twenty-six browser-based PDF tools to merge, split, compress, convert, sign and protect documents without uploading files or accounts.",
+    "featured": false
+  },
+  {
+    "name": "PDFKeepy",
+    "url": "https://pdfkeepy.com",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Compress PDFs to exact target sizes, merge, split and convert documents entirely in your browser, with no uploads or sign-up.",
     "featured": false
   },
   {
@@ -3385,6 +3633,38 @@
     "featured": false
   },
   {
+    "name": "Dice Roller Online",
+    "url": "https://diceroller-online.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Roll one to twenty dice online for games and classrooms, with sound settings, fullscreen mode and no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "SlidesExtract",
+    "url": "https://slidesextract.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Save public SlideShare presentations as PDF, PPTX or slide-image ZIP files by pasting the deck URL, without logging in.",
+    "featured": false
+  },
+  {
+    "name": "KeyBench",
+    "url": "https://typingtestfree.online/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Take timed typing tests measuring words per minute, accuracy, consistency and weak keys, with practice texts and no account.",
+    "featured": false
+  },
+  {
+    "name": "NENE.im Science Simulators",
+    "url": "https://nene.im",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Play interactive 3D science simulators covering astronomy, physics and Earth science, with fact-checked explanations and no login required.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -3935,6 +4215,22 @@
     "category": "Design Tools",
     "pricing": "Freemium",
     "description": "Convert SVGs and Hershey fonts into pen-plotter G-code in your browser, with safety simulator, free full-bed dry-run and A6 live export.",
+    "featured": false
+  },
+  {
+    "name": "Aura Effects",
+    "url": "https://auraeffects.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Download glowing gradient wallpapers or generate aura effects around uploaded photos, with one free creation daily and paid credits after.",
+    "featured": false
+  },
+  {
+    "name": "Infinite Color Screen",
+    "url": "https://evrynest.com/creation/infinite-color-screen/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Fullscreen colour palette and gradient generator with harmonies, contrast checks, saved palettes and CSS, JSON and PNG export.",
     "featured": false
   },
   {
@@ -5643,6 +5939,270 @@
     "featured": false
   },
   {
+    "name": "ChatGPT Subscription Calculator",
+    "url": "https://oachong.com/tools/subscription-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Chinese calculator comparing ChatGPT Plus and Pro tiers, expiry dates, monthly and daily costs, and estimated Codex points needed.",
+    "featured": false
+  },
+  {
+    "name": "True Solar Time Calculator",
+    "url": "https://mingmemo.com/en/true-solar-time",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert birth date, time and place to true solar time and Chinese hour, removing past daylight saving adjustments.",
+    "featured": false
+  },
+  {
+    "name": "BrickAndBudget",
+    "url": "https://brickandbudget.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Twelve free US home project cost calculators and budget planner with dated, sourced, editable rates and printable materials lists.",
+    "featured": false
+  },
+  {
+    "name": "MeetNewAI LLM API Cost Calculator",
+    "url": "https://meetnewai.com/models/api-cost-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate monthly LLM API costs from input tokens, output tokens, daily requests and cached share across listed models.",
+    "featured": false
+  },
+  {
+    "name": "CalcNest",
+    "url": "https://calcnest.top/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Multilingual collection of finance, health, math, date, construction and unit calculators and converters running instantly in your browser.",
+    "featured": false
+  },
+  {
+    "name": "CornerStone Bulk HVAC Parts Calculator",
+    "url": "https://cornerstoneairservice.com/bulk/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare two HVAC parts orders by quantity, unit price and freight to see which delivered total costs less before tax.",
+    "featured": false
+  },
+  {
+    "name": "CarTaxCalculators",
+    "url": "https://cartaxcalculators.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate car sales tax, title, registration and out-the-door price for all fifty states plus DC, including trade-in credits.",
+    "featured": false
+  },
+  {
+    "name": "Calculator Guide",
+    "url": "https://calculator-guide.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculators for finance, health, math and everyday life, with formulas, step-by-step guides and worked examples.",
+    "featured": false
+  },
+  {
+    "name": "WhetBench",
+    "url": "https://whetbench.com/calculators/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Knife sharpening calculators for steel-specific DPS angles, FEPA/JIS/micron grit conversion, progression gaps and clamp bevel error.",
+    "featured": false
+  },
+  {
+    "name": "FramingBlueprint",
+    "url": "https://framingblueprint.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Browser-local carpentry calculators for stair stringers, roof rafters, deck joists, deck beams and framing lumber board feet.",
+    "featured": false
+  },
+  {
+    "name": "NPS Calculator",
+    "url": "https://retentionpartners.nl/tools/nps-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter promoters, passives and detractors to calculate your Net Promoter Score instantly, with the result explained. No sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Staff Turnover Rate Calculator",
+    "url": "https://retentionpartners.nl/tools/personeelsverloop-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter departures and average headcount to calculate staff turnover percentage and indicative annual turnover costs, with healthy-range guidance.",
+    "featured": false
+  },
+  {
+    "name": "Pythagoras Equation Solver",
+    "url": "https://pythagorasequationsolver.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Solve right triangles for hypotenuse or any leg, with exact radical forms, Pythagorean triples and related distance solvers.",
+    "featured": false
+  },
+  {
+    "name": "Easy Roofing Calculator",
+    "url": "https://easyroofingcalculator.com/roof-pitch-calculator.html",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert roof pitch between rise over run, degrees and percent slope, with pitch multiplier, rafter length and pitch chart.",
+    "featured": false
+  },
+  {
+    "name": "Observatório de Taxas - Monetary Correction Calculator",
+    "url": "https://observatoriodetaxas.tec.br/correcao/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Update a monetary value between two dates using official Brazilian inflation indexes such as IPCA, IGP-M, INPC and IGP-DI.",
+    "featured": false
+  },
+  {
+    "name": "WithCalculator",
+    "url": "https://withcalculator.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Practical pottery, clay and 3D-printing calculators covering shrinkage, glaze batches, print costs and filament, free without an account.",
+    "featured": false
+  },
+  {
+    "name": "Grade Percentage Calculator",
+    "url": "https://inlighttools.com/grade-percentage-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert test scores and points into percentages and letter grades, with related final-grade and GPA calculators for students.",
+    "featured": false
+  },
+  {
+    "name": "CalcZila",
+    "url": "https://calczila.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculators for exact age, date differences, business days, percentages and everyday math, with instant browser results.",
+    "featured": false
+  },
+  {
+    "name": "WorthDex Grading Break-Even Calculator",
+    "url": "https://worthdex.com/tools/grading-break-even-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare net payout selling a trading card raw versus graded, using your prices, grader fees, shipping and platform fees.",
+    "featured": false
+  },
+  {
+    "name": "WorthDex Sell-Channel Payout Calculator",
+    "url": "https://worthdex.com/tools/sell-payout-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Enter a card or binder value and compare estimated net payout across selling channels with editable fee assumptions.",
+    "featured": false
+  },
+  {
+    "name": "Water28",
+    "url": "https://water28-tool.pages.dev/en/",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Estimate daily water intake range from age, weight, activity and climate, with soda-savings figures and a 28-day hydration tracker.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Net Advance Calculator",
+    "url": "https://deedarc.com/tools/net-advance/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate net cash after interest, fees and existing mortgage payoff, or work backwards from the cash a property buyer needs.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Exit Check Calculator",
+    "url": "https://deedarc.com/tools/exit-check/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Test sale or refinance proceeds against a bridging loan repayment date and estimate how much interim funding a late exit needs.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Re-bridge Calculator",
+    "url": "https://deedarc.com/tools/re-bridge-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare re-bridging on a new draw date with an extension by checking old-loan payoff, cash to bring and replacement costs.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Auction Finance Calculator",
+    "url": "https://deedarc.com/tools/auction-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate auction deposit, completion funding, gross loan and usable cash for UK property purchases with a staged timeline.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Loan-to-Value Calculator",
+    "url": "https://deedarc.com/tools/loan-to-value/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare gross and net loan-to-value against purchase price and lender valuation to see how fees affect borrowing headroom.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Bridging Loan Offer Comparison",
+    "url": "https://deedarc.com/tools/compare-offers/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare two lender proposals on matching dates and usable cash to see differences in interest, fees, repayment and conditions.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Bridging Loan Interest Calculator",
+    "url": "https://deedarc.com/tools/interest/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare monthly-serviced and rolled-up bridging interest over your loan term, including how compounding changes the final repayment.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Refurbishment Budget Planner",
+    "url": "https://deedarc.com/tools/refurbishment-budget/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Plan staged refurbishment funding against invoice dates and loan releases to identify temporary cash gaps before project completion.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Completion Planner",
+    "url": "https://deedarc.com/tools/completion-planner/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Map solicitor, valuation and document dates against a proposed completion deadline to identify where a delay may affect funding.",
+    "featured": false
+  },
+  {
+    "name": "DeedArc Development Exit Calculator",
+    "url": "https://deedarc.com/tools/development-exit/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Test development-loan repayment against two unit-sale receipts and planned dates, including how delayed releases affect the exit.",
+    "featured": false
+  },
+  {
+    "name": "Cropay Web Checkout vs IAP Revenue Calculator",
+    "url": "https://cropay.com/en/guides/web-checkout-vs-iap-revenue-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare cross-border web checkout net revenue against App Store and Google Play in-app purchase commissions, calculated locally in your browser.",
+    "featured": false
+  },
+  {
+    "name": "KitFizz Percentage Calculator",
+    "url": "https://www.kitfizz.store/tools/percentage-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate percentages, percentage increase and decrease, and what percent one number is of another, instantly in your browser with working shown.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -6064,6 +6624,46 @@
     "featured": false
   },
   {
+    "name": "TokWrapped",
+    "url": "https://tokwrapped.app/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Analyze TikTok data exports locally in your browser and generate statistics with vertical PNG share cards, no upload required.",
+    "featured": false
+  },
+  {
+    "name": "Sofia Instagram Counter",
+    "url": "https://www.sofia-post.com/en/tools/character-counter/instagram",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Count Instagram caption characters, hashtags and mentions live against platform limits before publishing your post.",
+    "featured": false
+  },
+  {
+    "name": "Fake Text Message Maker",
+    "url": "https://faketextmessagemaker.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Write both sides of a fictional chat in phone messaging styles and download it as an image or vertical video.",
+    "featured": false
+  },
+  {
+    "name": "CopyStage",
+    "url": "https://copystage.com/tools/",
+    "category": "Social Media Tools",
+    "pricing": "Freemium",
+    "description": "Count X post characters with exact weighted lengths and design 1080x1440 info-cards in your browser; free exports are watermarked.",
+    "featured": false
+  },
+  {
+    "name": "TikTok MP3 Downloader",
+    "url": "https://sssttk.com/tiktok-mp3-downloader/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Paste a public TikTok video link to convert its sound into an MP3 file and download it in your browser.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -6258,6 +6858,14 @@
     "featured": false
   },
   {
+    "name": "Rise Peak llms.txt Generator",
+    "url": "https://risepeakdigital.com/tools/llms-txt-generator/",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Build and validate llms.txt Markdown indexes in your browser, bulk-import URLs or sitemap snippets, and export starter files free.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -6391,6 +6999,30 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Generate 20Hz to 200Hz bass tones and logarithmic sweeps in your browser with presets, waveform modes and a vibrating speaker visualizer.",
+    "featured": false
+  },
+  {
+    "name": "Water Eject Online",
+    "url": "https://waterejectonline.com/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Play a 165 Hz tone or frequency sweep in your browser that may help loosen water from phone speaker grilles.",
+    "featured": false
+  },
+  {
+    "name": "4Dev MP4 to MP3 Converter",
+    "url": "https://4dev.net/mp4-to-mp3",
+    "category": "Audio Tools",
+    "pricing": "Freemium",
+    "description": "Convert MP4 video to MP3 audio directly in your browser without uploading files, signing up, or installing software.",
+    "featured": false
+  },
+  {
+    "name": "PixelFx 8-Bit Sound Effect Maker",
+    "url": "https://pixelfx.io/sfx/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Shape 274 free CC0 retro game sound presets with pitch and bitcrush controls, then export WAV files or ZIP packs.",
     "featured": false
   },
   {
@@ -6866,6 +7498,78 @@
     "featured": false
   },
   {
+    "name": "4Dev MOV to MP4 Converter",
+    "url": "https://4dev.net/mov-to-mp4",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Convert MOV video files to widely compatible MP4 format directly in your browser without uploads, signup, or installation.",
+    "featured": false
+  },
+  {
+    "name": "Subtitle Sync by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/file/subtitle-sync",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Retime SRT, VTT, ASS and SBV subtitles by anchoring lines, diagnosing constant delay versus steady drift in browser.",
+    "featured": false
+  },
+  {
+    "name": "Alem Tools Kit",
+    "url": "https://alemtoolskit.com",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Amharic collection of PDF, image, OCR, calculator and document tools that process files locally in your browser free.",
+    "featured": false
+  },
+  {
+    "name": "Moon Tools Hub",
+    "url": "https://moontoolshub.com",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Fourteen free browser tools for image, PDF and productivity tasks, with no sign-up and files staying on device.",
+    "featured": false
+  },
+  {
+    "name": "StructKit",
+    "url": "https://tools.structlab.cn/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Chinese browser-local toolbox for PDF, image, spreadsheet, video and 3D file tasks, with zero uploads and no registration.",
+    "featured": false
+  },
+  {
+    "name": "idoai QR Code Generator",
+    "url": "https://idoai.cc/en/qr-generator/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Create QR codes from links or text with custom colors and an optional logo, downloadable as PNG or SVG.",
+    "featured": false
+  },
+  {
+    "name": "ToolGhost",
+    "url": "https://www.toolghost.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free online PDF converters, calculators, image tools, SEO utilities and AI generators, most usable without registration or sign-up.",
+    "featured": false
+  },
+  {
+    "name": "NoUploadKit",
+    "url": "https://nouploadkit.online/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for documents, photos, finance and paperwork that run entirely on your device, with no uploads or accounts.",
+    "featured": false
+  },
+  {
+    "name": "NEXUS//WATCH",
+    "url": "https://nexus-watch.net/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Live dashboard aggregating global news and AI/tech headlines with world clocks and crypto and currency rates, no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -7191,6 +7895,86 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Compress JPG, PNG and WebP images in your browser with quality, target-size and max-edge controls, including batch ZIP download, no upload.",
+    "featured": false
+  },
+  {
+    "name": "4Dev JPG to WebP Converter",
+    "url": "https://4dev.net/jpg-to-webp",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Convert JPG images to smaller WebP files for websites directly in your browser, without uploading images or signing up.",
+    "featured": false
+  },
+  {
+    "name": "PhotoToLaser",
+    "url": "https://www.phototolaser.com/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Preview photos with laser engraving dithering and depth maps in your browser; full-resolution exports require credits or a pass.",
+    "featured": false
+  },
+  {
+    "name": "Grid Maker for Drawing",
+    "url": "https://gridmakerfordrawing.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Upload a portrait photo, overlay a numbered drawing grid, and scale it to paper, canvas or wall size.",
+    "featured": false
+  },
+  {
+    "name": "One Million Tools Image Compressor",
+    "url": "https://onemilliontools.com/image/image-compressor",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPEG, PNG and WebP images in your browser using OxiPNG lossless PNG, without uploading files or accounts.",
+    "featured": false
+  },
+  {
+    "name": "One Million Tools Table Image to Excel",
+    "url": "https://onemilliontools.com/image/image-table-to-excel",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Convert table screenshots into editable Excel files in your browser, keeping merged cells, multi-level headers, colours and borders.",
+    "featured": false
+  },
+  {
+    "name": "XT Lens Filter Finder",
+    "url": "https://xtfilters.com/lens-filter-finder",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Look up exact front filter thread sizes in millimetres for camera lenses, with direct-fit and step-up ring guidance.",
+    "featured": false
+  },
+  {
+    "name": "Free Image Resizer",
+    "url": "https://freeimageresizer.org/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Resize images by pixels, centimetres or target kilobytes, crop, compress and convert formats in your browser without uploading.",
+    "featured": false
+  },
+  {
+    "name": "idoai Photo Collage Maker",
+    "url": "https://idoai.cc/en/photo-collage/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Combine one to nine photos into collages with selectable layouts and social media aspect ratios, processed in your browser.",
+    "featured": false
+  },
+  {
+    "name": "VfxSmith GIF to Sprite Sheet Converter",
+    "url": "https://vfxsmith.com/tools/gif-to-sprite-sheet/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Convert animated GIFs into transparent PNG sprite sheets with Godot, Unity, Aseprite and Sparrow frame-timing exports, in-browser.",
+    "featured": false
+  },
+  {
+    "name": "Eyebrow Simulator Game - Photo Brow Try-On",
+    "url": "https://eyebrowsimulatorgame.com/eyebrow-shape-try-on",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Preview six eyebrow shapes and five shades on a model or your own photo locally in the browser, then export a PNG.",
     "featured": false
   },
   {

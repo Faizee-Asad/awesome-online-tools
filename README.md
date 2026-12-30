@@ -119,6 +119,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [idoai Photo Collage Maker](https://idoai.cc/en/photo-collage/) — Combine one to nine photos into collages with selectable layouts and social media aspect ratios, processed in your browser. _Free_
 - [VfxSmith GIF to Sprite Sheet Converter](https://vfxsmith.com/tools/gif-to-sprite-sheet/) — Convert animated GIFs into transparent PNG sprite sheets with Godot, Unity, Aseprite and Sparrow frame-timing exports, in-browser. _Free_
 - [Eyebrow Simulator Game - Photo Brow Try-On](https://eyebrowsimulatorgame.com/eyebrow-shape-try-on) — Preview six eyebrow shapes and five shades on a model or your own photo locally in the browser, then export a PNG. _Free_
+- [YourTool Image Compressor](https://yourtool.top/image-compressor) — Compress JPG, PNG and WebP images in your browser with an adjustable quality slider, then download the smaller file without uploading. _Free_
+- [PixelPress Image Size Checker](https://pressmypixels.com/image-size-checker) — Check original image dimensions, format and exact byte count against upload requirements without converting or resaving the file itself. _Freemium_
+- [PixelPress 20 KB Portrait Resizer](https://pressmypixels.com/resize-image-to-20kb) — Crop a portrait photo to a specified pixel frame, adjust its position and save a JPEG under twenty thousand bytes. _Freemium_
+- [PixelPress 200 KB Photo Comparison](https://pressmypixels.com/resize-image-to-200kb) — Compare two JPEG exports below two hundred thousand bytes at full resolution and choose which version preserves the details needed. _Freemium_
+- [VisualNest Image Compressor](https://visualnest.si/lab/image-compressor) — Compress up to thirty JPG, PNG or WebP images at once, set a target size in KB, processed in your browser. _Free_
+- [UNFCK Compress Image to Exact Size](https://unfck.site/tools/compress-image-to-size) — Compress images to an exact target size such as 20KB, 50KB or 100KB, choosing output format in your browser. _Free_
 
 ### Finance Tools
 
@@ -276,6 +282,25 @@ A community directory of free online tools submitted by their makers — calcula
 - [Infinio Tools GSTIN Validator](https://infiniotools.com/finance/gstin-validator) — Check a GSTIN's format and checksum locally in your browser; passing does not confirm current GST registration status. _Free_
 - [CryptoToolHub](https://huain12.github.io/cryptotoolhub/) — Free crypto calculators for profit, DCA, leverage, liquidation, staking and mining, plus live coin prices and crypto news. _Free_
 - [Cropay Visa VAMP & Chargeback Ratio Calculator](https://cropay.com/en/guides/chargeback-ratio-calculator/) — Model monthly Visa VAMP fraud alerts, chargeback ratios and threshold headroom for cross-border payment teams, calculated locally in your browser. _Free_
+- [Crisplo US Tariff Audit](https://crisplo.com/free-us-tariff-audit) — Audit US carrier duty invoices locally, splitting customs duty from FedEx, DHL, UPS and USPS surcharges to flag disputable overcharges. _Freemium_
+- [FlipMarginCalc](https://flipmargincalc.com/) — Compare marketplace seller fees, net profit and reverse pricing across eBay, Etsy, Amazon, Stripe, Depop, Mercari and Poshmark free. _Free_
+- [PayoutZero](https://effe88.github.io/payoutzero/) — Convert Etsy, Shopify, Amazon and Stripe CSVs into QuickBooks and Xero journals offline in your browser, with a free one-period export. _Freemium_
+- [VisualNest Invoice Generator](https://visualnest.si/lab/invoice-generator) — Fill in an invoice with your logo, tax, discount and currency, then print it or save it as PDF free. _Free_
+- [Zestify Stripe Fee Calculator](https://zestify7.online/stripe-fee-calculator/) — Calculate Stripe domestic, international and currency-conversion fees, ACH caps and reverse gross-up invoice amounts locally in your browser, free. _Free_
+- [CAMTrueUp](https://effe88.github.io/camtrueup/) — Audit commercial NNN CAM reconciliations and tenant overcharges locally from ledger CSV files, with a free interactive audit and sample data. _Freemium_
+- [Billsmith](https://billsmith.app/) — Make free PDF invoices, estimates and receipts in your browser with UK VAT and CIS or US sales tax handled. _Freemium_
+- [TakeHomio](https://takehomio.com/) — Free US paycheck calculators for all 50 states with 2027 federal and state tax tables, take-home guides and salary rankings. _Free_
+- [Calculadora gratuita de cobranzas (Kit Express)](https://project30978.websitepublisher.ai/diagnostico-cobranzas.html) — Spanish-language calculator for outstanding invoice balances and receivables aging in the browser, without registration or uploading your business data. _Freemium_
+- [Aussie Pay Calculator](https://aussiepaycalculator.com/) — Australian salary and wage calculator estimating take-home pay with income tax, superannuation, HELP debt and Medicare levy for 2026-27. _Free_
+- [MarginFee](https://marginfee.com/) — Free no-signup calculators for Amazon, Etsy, eBay, Shopify, Stripe and PayPal fees, net profit and margin per sale. _Free_
+- [SalaryCalculator Malaysia](https://mysalarycalculator.my/payroll-calculator/) — Malaysia payroll calculator estimating employee net pay and total employer cost with EPF, SOCSO, EIS, PCB and overtime. _Free_
+- [RIC Forex Trading Calculators](https://ricforex.com/en/calculators.html) — Three browser calculators for forex position size, gain needed to recover from drawdown, and cost of a profit-share fee. _Free_
+- [MarjHesap](https://marjhesap.com/) — Turkish calculators for marketplace profit, net salary, VAT, loans, rent, severance pay and road tolls using official rates. _Free_
+- [DSCR Calculator](https://usecoverline.com/calculators/dscr-worksheet/) — Debt service coverage ratio calculator comparing property rent against principal, interest, taxes, insurance and HOA dues, without signup. _Free_
+- [DSCR Max Loan Calculator](https://usecoverline.com/calculators/dscr-max-loan/) — Work backwards from rent and required DSCR ratio to the largest loan, purchase price supported and cash needed. _Free_
+- [RektCalc](https://rektcalc.com/) — Free crypto futures calculator for liquidation price, position sizing, profit and loss, and funding rates across major exchanges. _Free_
+- [Hard Money Loan Calculator](https://usecoverline.com/calculators/hard-money-loan/) — Size a flip loan with points, fees and interest to see all-in annual cost and cash the deal needs. _Free_
+- [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) — Chrome extension auditing missing Amazon EU and UK VAT invoices, exporting PDF ZIP archives and four-sheet Excel summaries locally. _Freemium_
 
 ### Developer Tools
 
@@ -345,6 +370,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Stripe webhook signature debugger](https://paidcheck.app/tools/stripe-webhook-signature-debugger) — Verify a Stripe webhook signature from signing secret, signature header and raw body, and see common verification failure causes. _Free_
 - [Spreadsheet Compare](https://quorumproof.com/tools/spreadsheet-compare/) — Compare two Excel, CSV or TSV files by a unique key column to find added, removed and changed rows in your browser. _Free_
 - [SSL Certificate Decoder & Chain Checker (ToolsOfWeb)](https://www.toolsofweb.com/tools/dev/certificate-decoder) — Decode SSL/X.509 certificates, chains and CSRs in the browser, check chain order and expiry, and export a corrected fullchain.pem file. _Free_
+- [RowLatch Free CSV Pre-Flight Checker](https://rowlatch.crisplo.com/free-csv-check) — Check Shopify and WooCommerce CSV or Excel catalogs locally for barcode corruption, duplicate SKUs and price typos before importing them. _Freemium_
+- [Wix Blog Export Converter](https://prometheus-maker.github.io/wix-blog-export/) — Convert a Wix blog RSS feed into a WordPress WXR file, Markdown ZIP or CSV directly in your browser, free. _Free_
+- [APK Analyzer](https://www.toolsofweb.com/tools/dev/apk-analyzer) — Inspect an APK in your browser for permissions, exported components, deep links, signer fingerprint and decoded AndroidManifest, with nothing uploaded. _Free_
+- [ACRDraft](https://acrdraft.crisplo.com/) — Local-first WCAG 2.1 Level A and AA accessibility auditor with 50-criterion manual verification workbench and watermarked preview exports. _Freemium_
 
 ### Calculator Tools
 
@@ -629,6 +658,32 @@ A community directory of free online tools submitted by their makers — calcula
 - [DeedArc Development Exit Calculator](https://deedarc.com/tools/development-exit/) — Test development-loan repayment against two unit-sale receipts and planned dates, including how delayed releases affect the exit. _Free_
 - [Cropay Web Checkout vs IAP Revenue Calculator](https://cropay.com/en/guides/web-checkout-vs-iap-revenue-calculator/) — Compare cross-border web checkout net revenue against App Store and Google Play in-app purchase commissions, calculated locally in your browser. _Free_
 - [KitFizz Percentage Calculator](https://www.kitfizz.store/tools/percentage-calculator/) — Calculate percentages, percentage increase and decrease, and what percent one number is of another, instantly in your browser with working shown. _Free_
+- [BaZi Field Notes](https://bazi-field-notes.vercel.app) — Calculate a BaZi Four Pillars chart in plain English, with free Day Master, Five Elements balance and compatibility teaser tools. _Freemium_
+- [MakerCalcly](https://makercalcly.com) — Free pricing calculators for makers selling 3D prints, resin and laser work, covering material costs, marketplace fees and profit margins. _Free_
+- [Rounding Solver](https://roundingsolver.com) — Round decimals, whole numbers and large numbers to any place value instantly in your browser, free with no registration required. _Free_
+- [Yangzi Floor 20GP Loading Calculator](https://en.yzwood.com/guides/flooring-container-loading) — Estimate flooring quantities per twenty-foot shipping container and compare landed costs using carton dimensions, freight rates and supplier quotes. _Free_
+- [Yangzi Floor Budget Calculator](https://www.yzwood.com/guides/flooring-budget) — A Chinese-language calculator for estimating flooring budgets, material waste and installation costs, with side-by-side comparisons of two supplier quotes. _Free_
+- [Rafter Calculator](https://gravnest.com/tools/rafter-calculator) — Calculate rafter length, roof angle, rise, hip rafter length, board count and material cost from span, run and pitch. _Free_
+- [Steps to Miles Calculator](https://steptomilescalculator.com/) — Convert steps to miles or kilometers using your height or step length, and calculate walking time for any distance free. _Free_
+- [Toolesh Simple Interest Calculator](https://toolesh.com/simple-interest-calculator/) — Calculate simple interest from principal, annual rate and time period, with final total and year-by-year breakdown shown instantly. _Free_
+- [PlanMyPour](https://planmypour.com/) — Free DIY material calculators for concrete, gravel, mulch and asphalt, giving cubic yards, bags, tons and cost with waste allowance. _Free_
+- [CalcuSolved](https://calcusolved.com) — Free online calculators for money, math, health, travel, home and selling, searchable by category with everyday quick-answer tools. _Free_
+- [HVACSeek Heat Pump Installation Cost Calculator](https://hvacseek.com/calculators/heat-pump-installation-cost/) — Budget a ducted or ductless heat pump installation by capacity, zone count or your own installer quote, in your browser. _Free_
+- [Free TI-84 Calculator](https://freeti84calculator.com/) — Browser-based TI-84 Plus CE style graphing calculator simulator for algebra, calculus and statistics, with no download or signup required. _Free_
+- [Practical Digital Studio Free Calculators](https://website-automation.dgrant22.workers.dev/) — Ten free browser calculators for freelancers covering hourly rates, project profit, scope creep, change orders and fixed-price project pricing. _Free_
+- [Missed Call Cost Calculator](https://aivoicesys.com/missed-call-cost-calculator/) — Estimate monthly and yearly revenue at risk from missed calls using your call volume, average job value and close rate. _Free_
+- [EU Packaging EPR & LUCID Weight Checker](https://tareledger.crisplo.com/free-eu-packaging-check) — Check EU packaging weights and LUCID/EPR compliance gaps locally in your browser from a store CSV or Excel export. _Freemium_
+- [Pixel to Inches Converter](https://gravnest.com/tools/pixel-to-inches-converter) — Convert pixels to inches at any PPI, check print size and paper fit, preview cropping and export a size card. _Free_
+- [Adii Digital Calculator](https://adiidigital.site) — Free concrete calculators for slabs, driveways, patios and footings, estimating cubic yards, bag counts, materials and project cost. _Free_
+- [RechnerKlar](https://rechnerklar-de.vercel.app) — Thirty free German calculators for salary, taxes, loans and family benefits with 2026 values, formulas and worked examples included. _Free_
+- [RoofSums](https://roofsums.com/) — Free roofing and exterior calculators for roof pitch, shingles, metal roof cost, gutters, rafter spacing and ventilation, without signup. _Free_
+- [Elusive Innovations Savings Calculator](https://www.elusiveinnovations.nl/en/savings-calculator) — Calculate annual hours and labour costs for a recurring manual task using team size, weekly hours, working weeks and hourly cost. _Free_
+- [Dates and Hours](https://datesandhours.com/) — Free date and time calculators for days from today, days between dates, hours worked, time cards and holiday countdowns. _Free_
+- [Glass Area Calculator by Tint & Screen](https://tintandscreen.co.za/window-tinting-prices/#measure-glass) — Enter pane widths and heights in millimetres and the number of each size to estimate total glass area. _Free_
+- [Elecart Overtime Calculator](https://elecart.us/tools/overtime-calculator/) — Free overtime calculator working out time-and-a-half and double-time pay per week from your hourly rate and hours worked. _Free_
+- [OvertimeKit](https://overtimekit.pages.dev/) — US overtime pay calculator covering FLSA time-and-a-half, state daily-overtime rules, blended rates and 2026 no-tax-on-overtime deduction. _Free_
+- [Chalk & Rule Cleaning Quote Calculator](https://chalkandrule.com/cleaning-calculator/) — Create Good, Better and Best cleaning quotes from square footage, rooms, visit frequency, add-ons, tax and recurring discounts. _Free_
+- [Güneş Paneli Maliyeti](https://gunespanelimaliyeti.com/#hesap) — Turkish calculator estimating solar panel system size, installation cost, annual savings and payback by province and electricity use. _Free_
 
 ### AI Tools
 
@@ -654,6 +709,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [IsThisImageAI](https://isthisimageai.io/) — Upload a photo or paste an image URL to get an AI-generation verdict, confidence score and explanation, no sign-up. _Freemium_
 - [Unlimited AI Image](https://unlimitedaiimage.com/) — Generate one watermarked AI image preview daily without sign-up; watermark-free commercial generation requires a paid monthly plan. _Freemium_
 - [58q8 (山羊胡导航)](https://58q8.com/scenes) — Chinese AI tool directory organising websites into step-by-step workflow scene packs for tasks like presentations, videos and short dramas. _Free_
+- [AI Boyfriend Call](https://aiboyfriendcall.com/) — Talk with fictional AI boyfriend characters by voice or text in your browser, starting with a free thirty-second call, no sign-up. _Freemium_
+- [Free AI Video Call](https://aivideocall.org/) — Make browser-based AI voice and video calls with preset companions, camera off by default, including a free daily thirty-second voice call. _Freemium_
+- [TranslateByVoice](https://translatebyvoice.com/) — Browser voice translator for 70+ languages with dual-microphone conversation mode, voice notes and live rooms, usable without signing up. _Free_
+- [Shuka Planet AI Subscription Price Widget](https://shukaplanet.com/embed/) — Embeddable price widget showing the daily ChatGPT Plus subscription market median, sample size, price range and disclosed own-store price. _Free_
+- [Collective AI Tools](https://collectiveai.tools) — Searchable open index of AI tools and MCP servers with categories, leaderboard, pricing labels and a natural-language tool finder. _Free_
+- [APICostCalc](https://apicostcalc.com/) — Compare LLM API pricing across OpenAI, Anthropic, Google and other providers by token usage, requests and monthly volume. _Free_
 
 ### Writing Tools
 
@@ -775,6 +836,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [SlidesExtract](https://slidesextract.com/) — Save public SlideShare presentations as PDF, PPTX or slide-image ZIP files by pasting the deck URL, without logging in. _Free_
 - [KeyBench](https://typingtestfree.online/) — Take timed typing tests measuring words per minute, accuracy, consistency and weak keys, with practice texts and no account. _Free_
 - [NENE.im Science Simulators](https://nene.im) — Play interactive 3D science simulators covering astronomy, physics and Earth science, with fact-checked explanations and no login required. _Free_
+- [Click Counter Now – Tally Chart Maker](https://clickcounternow.com/tally-chart/) — Record a class vote, group tally marks by five, check totals, and print or save the completed tally chart. _Free_
 
 ### PDF Tools
 
@@ -833,6 +895,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [idoai PDF Tools](https://idoai.cc/en/pdf-tools/) — Merge PDFs, extract specific page ranges, or convert PDF pages to PNG and JPG images, entirely in your browser. _Free_
 - [VisoPDF](https://visopdf.com) — Twenty-six browser-based PDF tools to merge, split, compress, convert, sign and protect documents without uploading files or accounts. _Free_
 - [PDFKeepy](https://pdfkeepy.com) — Compress PDFs to exact target sizes, merge, split and convert documents entirely in your browser, with no uploads or sign-up. _Free_
+- [InstantPDF](https://www.instantpdf.net/) — Merge, split, rotate, crop, watermark and convert PDFs with eighteen free browser tools, no sign-up and no watermarks added. _Free_
+- [PDFKnot](https://pdfknot.me) — Free browser PDF toolkit with seventy-seven tools for merging, splitting, compressing, converting, signing and editing PDFs locally without sign-up. _Free_
+- [Fyleo](https://getfyleo.com) — Free browser PDF and file tools to combine, split, compress, convert, sign, watermark and redact documents without uploading files. _Free_
+- [ToolConv](https://toolconv.com/) — Fifty free local-first browser utilities for PDF, image, spreadsheet, developer data and unit conversion, with no sign-up or watermarks. _Free_
+- [CivicReflow](https://civicreflow.crisplo.com/) — Browser-local ADA Title II PDF accessibility triage that reflows simple documents into semantic HTML5 or WordPress Gutenberg blocks. _Freemium_
+- [SignLane](https://signlane.runlocaltools.com/) — Fill PDF forms, add signatures and dates, permanently redact text, and merge, split or compress PDFs entirely in-browser. _Freemium_
 
 ### Productivity Tools
 
@@ -921,6 +989,15 @@ A community directory of free online tools submitted by their makers — calcula
 - [ToolGhost](https://www.toolghost.com/) — Free online PDF converters, calculators, image tools, SEO utilities and AI generators, most usable without registration or sign-up. _Free_
 - [NoUploadKit](https://nouploadkit.online/) — Free browser tools for documents, photos, finance and paperwork that run entirely on your device, with no uploads or accounts. _Free_
 - [NEXUS//WATCH](https://nexus-watch.net/) — Live dashboard aggregating global news and AI/tech headlines with world clocks and crypto and currency rates, no sign-up. _Freemium_
+- [Fullscreen Text](https://full-screen.app/) — Type a short message and display it as large readable fullscreen text on phones, tablets, laptops or event screens instantly. _Free_
+- [VisualNest Email Signature Generator](https://visualnest.si/lab/email-signature-generator) — Fill in your details, choose a style and copy a text-based email signature for Gmail, Outlook or Apple Mail without account. _Free_
+- [VisualNest QR Code Generator](https://visualnest.si/lab/qr-code-generator) — Create QR codes for links, Wi-Fi, WhatsApp and contact cards in your browser, with PNG and SVG downloads, no account. _Free_
+- [Toolify](https://toolify.cv/) — Free browser-based calculators, converters, generators and everyday utilities with no sign-up, including health, finance, text, password, QR and developer tools. _Free_
+- [Toolesh Invoice Generator](https://toolesh.com/invoice-generator/) — Create professional invoices in your browser with live preview, tax and discount totals, then print or download as PDF free. _Free_
+- [Skip The Rest](https://skiptherest.com/) — Describe your team size, need and budget to get ranked small-team software picks with per-team prices and fit reasons. _Free_
+- [AllTools Online](https://all-tools-tech.vercel.app/) — Hub of 57 free on-device PDF, image, design, developer and utility tools that run in your browser without signup. _Free_
+- [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps with sourced facts on ownership, country, self-hosting and free plans, without signing in. _Free_
+- [GPS Speedometer](https://www.gpsspeedometer.net/) — Live GPS speedometer showing your current speed in the browser, free with no app install or signup required. _Free_
 
 ### Travel Tools
 
@@ -937,6 +1014,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Biking Network GPX Editor](https://biking.network/gpx/) — Plan a bike route on real roads or edit a GPX file, check surface and climbs, and save it as GPX, TCX or FIT. _Free_
 - [NomadicWade Travel Tools](https://www.nomadicwade.com/tools) — Free browser tools for trip planning: visa checker, carry-on size checker, trip planner, cost calculator and more. No account needed. _Free_
 - [EasyToolsNest Live Flight Tracker](https://easytoolsnest.com/tools/uae-airport-flight-status) — Check live departures and arrivals for UAE airports by flight number, airline or city, free in your browser without signup. _Free_
+- [Europe Strike Calendar](https://esim.feivora.com/en/europe-strike-calendar/) — Subscribe to European train, metro and airport strike updates for your city in iPhone, Google or Outlook calendar apps. _Free_
+- [SpeediDash](https://speedidash.com/) — Browser GPS speedometer showing live speed in km/h, mph or knots, with dial, digital, map and mirrored head-up display views. _Free_
+- [Routenplaner NZ Asien](https://croupier-nz-asien.github.io/nz-asien-route/) — Route planner for New Zealand and Southeast Asia: build map routes with places, season colours, must-sees, budget, timing and checklist. _Free_
 
 ### Design Tools
 
@@ -962,6 +1042,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [PlotBed Studio](https://plot.deepfundai.com/) — Convert SVGs and Hershey fonts into pen-plotter G-code in your browser, with safety simulator, free full-bed dry-run and A6 live export. _Freemium_
 - [Aura Effects](https://auraeffects.com/) — Download glowing gradient wallpapers or generate aura effects around uploaded photos, with one free creation daily and paid credits after. _Freemium_
 - [Infinite Color Screen](https://evrynest.com/creation/infinite-color-screen/) — Fullscreen colour palette and gradient generator with harmonies, contrast checks, saved palettes and CSS, JSON and PNG export. _Free_
+- [VTTSmith Tabletop Token Maker](https://vttsmith.com/) — Create tabletop RPG tokens in your browser with fantasy borders, transparent PNG export, Foundry VTT ZIP packs and printable standee sheets. _Freemium_
+- [LAVITTO Flooring Visualiser](https://lavitto.com.au/colours/visualiser) — Preview thirty-two hybrid and laminate flooring colours in your own room photo with automatic floor detection and adjustable board direction. _Free_
+- [FontsGenOnline](https://fontsgenonline.com/) — Generate fancy text in 150+ font styles per tool for social posts and names, then copy, paste or download PNG. _Free_
+- [AdPack Meta Ad Size & Safe-Zone Spec Checker](https://adpack.crisplo.com/free-meta-ad-size-spec-checker) — Check Meta Feed, Stories and Reels ad dimensions and aspect ratios, and preview UI safe zones on local images privately. _Freemium_
 
 ### SEO Tools
 
@@ -991,6 +1075,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Cortex Studio GEO Audit](https://cortexstudio.ca/en/tools/geo-audit) — Check whether ChatGPT mentions your brand or cites your website by testing three customer questions, without signing up. _Free_
 - [Domain Audit Free AI Crawler Access Checker](https://domain-audit-free.timotheebusch.workers.dev/ai-crawler-access) — Compare your robots.txt policy with HTTP responses served to GPTBot, ClaudeBot, PerplexityBot and other AI crawlers, flagging CDN blocks free. _Free_
 - [Rise Peak llms.txt Generator](https://risepeakdigital.com/tools/llms-txt-generator/) — Build and validate llms.txt Markdown indexes in your browser, bulk-import URLs or sitemap snippets, and export starter files free. _Free_
+- [VisualNest Schema Generator](https://visualnest.si/lab/schema-generator) — Generate JSON-LD schema markup and an llms.txt file from a form in your browser, then copy code to your website. _Free_
+- [Toolesh Slug Generator](https://toolesh.com/slug-generator/) — Convert titles into clean SEO-friendly URL slugs instantly in your browser, with bulk mode, stop-word removal and text download. _Free_
+- [LaunchYay website check](https://launchyay.com/check) — Check what link previews, Google and AI tools get from your page, and see what to fix before launching. _Free_
 
 ### Social Media Tools
 
@@ -1028,6 +1115,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Fake Text Message Maker](https://faketextmessagemaker.com/) — Write both sides of a fictional chat in phone messaging styles and download it as an image or vertical video. _Free_
 - [CopyStage](https://copystage.com/tools/) — Count X post characters with exact weighted lengths and design 1080x1440 info-cards in your browser; free exports are watermarked. _Freemium_
 - [TikTok MP3 Downloader](https://sssttk.com/tiktok-mp3-downloader/) — Paste a public TikTok video link to convert its sound into an MP3 file and download it in your browser. _Free_
+- [phpBB Web Discord Timestamp Generator](https://www.phpbbweb.com/) — Turn a date, time and time zone into Discord timestamp codes in all seven formats, with a live preview. _Free_
+- [Dopamine Fortune Korean Personality Test](https://treo66243-ctrl.github.io/dopamine-test/) — Korean-language ten-question personality fortune test about daily dopamine habits, with five result types and a shareable result card. _Free_
 
 ### Audio Tools
 
@@ -1051,6 +1140,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Water Eject Online](https://waterejectonline.com/) — Play a 165 Hz tone or frequency sweep in your browser that may help loosen water from phone speaker grilles. _Free_
 - [4Dev MP4 to MP3 Converter](https://4dev.net/mp4-to-mp3) — Convert MP4 video to MP3 audio directly in your browser without uploading files, signing up, or installing software. _Freemium_
 - [PixelFx 8-Bit Sound Effect Maker](https://pixelfx.io/sfx/) — Shape 274 free CC0 retro game sound presets with pitch and bitcrush controls, then export WAV files or ZIP packs. _Free_
+- [Suno Music Download WAV & MP3 Converter](https://www.sunomusicdownload.com/suno-wav-downloader) — Export public Suno songs or local audio files as uncompressed sixteen-bit WAV or MP3 directly in your browser, free. _Free_
+- [Song Mashup Maker](https://song-mashup-maker.com/) — Mix two MP3 or WAV files in your browser, adjusting tempo, pitch, level and start offsets, with overlay or sequential playback. _Freemium_
+- [SoundTestBox](https://soundtestbox.com/) — Free browser audio tests for speakers, headphones, left-right channels, surround, bass and microphones, plus tone and noise generators. _Free_
 
 ### Hindi Tools
 

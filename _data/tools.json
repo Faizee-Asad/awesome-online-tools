@@ -1331,6 +1331,30 @@
     "featured": false
   },
   {
+    "name": "NettClarity",
+    "url": "https://nettclarity.co.uk/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "UK take-home pay calculator for 2026/27 covering tax, National Insurance, pension and student loans across England, Scotland, Wales and Northern Ireland.",
+    "featured": false
+  },
+  {
+    "name": "CalcWise Tools",
+    "url": "https://calcwise-tools.netlify.app/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free finance calculators for mortgage, loans, compound interest, salary, savings, credit card payoff and retirement, with formulas and worked examples explained.",
+    "featured": false
+  },
+  {
+    "name": "YikeBit Gold to Bitcoin Calculator",
+    "url": "https://yikebit.com/en/tools",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Convert grams of gold to Bitcoin or back using live USD gold and BTC quotes, with formula, timestamps and estimate limits shown.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1512,6 +1536,22 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "Identify a fish from one uploaded photo and compare the likely matches and look-alikes, with up to 10 free scans before any sign-up.",
+    "featured": false
+  },
+  {
+    "name": "AnyMotion",
+    "url": "https://anymotion.im/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Browser AI video editor with daily free credits for auto cuts, captions and no-watermark export, plus local no-signup video utilities.",
+    "featured": false
+  },
+  {
+    "name": "PestSorted Bug Identifier",
+    "url": "https://pestsorted.com/bug-identifier",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Upload a photo or answer questions to check whether a household bug looks like a cockroach, termite or spider, with published accuracy.",
     "featured": false
   },
   {
@@ -1817,6 +1857,14 @@
     "category": "Writing Tools",
     "pricing": "Free",
     "description": "Turns words into cursive in 20 handwriting styles, with copyable script text, transparent PNG downloads and printable practice worksheets for tracing.",
+    "featured": false
+  },
+  {
+    "name": "Free Online Teleprompter",
+    "url": "https://greenscreenapp.us/tools/online-teleprompter/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Paste a script and read it with adjustable speed and font size, mirror mode, fullscreen and countdown, entirely in your browser.",
     "featured": false
   },
   {
@@ -2260,6 +2308,30 @@
     "featured": false
   },
   {
+    "name": "DeskCheatSheet",
+    "url": "https://deskcheatsheet.com/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Fifteen free browser tools for spreadsheets, regex, JSON and Windows tasks, plus copy-ready cheat sheets, no account required.",
+    "featured": false
+  },
+  {
+    "name": "Hosting check for TYPO3 and Shopware 6",
+    "url": "https://eonfoundry.dev/en/tools/hosting-check",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Enter PHP version, database and memory limit to check whether your server can run TYPO3 or Shopware 6.",
+    "featured": false
+  },
+  {
+    "name": "EDI CSV Parser",
+    "url": "https://edicsvparser.com/",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Preview X12 and EDIFACT EDI files as searchable tables in your browser without uploading; full CSV, Excel, JSON and XML export is paid.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -2628,6 +2700,22 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Browser-based 2027 wall calendar PDF generator with local .ics import, 22-country holidays, and print-ready A4, Letter, Arch D 24x36, A0, and A1 vector exports.",
+    "featured": false
+  },
+  {
+    "name": "Open Doc Tools",
+    "url": "https://opendoctools.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Eighty-one PDF, image and office tools including merge, split, compress and convert, most running locally without an account.",
+    "featured": false
+  },
+  {
+    "name": "RoRoTo PDF Compress",
+    "url": "https://roroto.com/tools/pdf-compress/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Compress PDFs at three levels with a before-and-after page preview, entirely in your browser without uploading the file anywhere.",
     "featured": false
   },
   {
@@ -3273,6 +3361,30 @@
     "featured": false
   },
   {
+    "name": "Spelling Bee Answers Today Solver",
+    "url": "https://spellingbeeanswerstoday.com/solver/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free NYT Spelling Bee solver: enter seven letters to find valid words, pangrams and hints, with daily answers.",
+    "featured": false
+  },
+  {
+    "name": "Bell Dates",
+    "url": "https://belldates.turleydesigns.com/",
+    "category": "Education Tools",
+    "pricing": "Freemium",
+    "description": "School closure dates for 25 large US districts, with free phone calendar feeds and an optional merged family feed.",
+    "featured": false
+  },
+  {
+    "name": "MapTapGames",
+    "url": "https://maptapgames.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Daily 3D globe geography and history game with 292 locations, distance scoring, a 36-day archive and unlimited practice.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -3815,6 +3927,14 @@
     "category": "Design Tools",
     "pricing": "Freemium",
     "description": "Browser CAD tool converting silhouettes into 3D-printable 3MF and STL wall shadow lamp kits, with free tolerance coupons and optics calculator.",
+    "featured": false
+  },
+  {
+    "name": "PlotBed Studio",
+    "url": "https://plot.deepfundai.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Convert SVGs and Hershey fonts into pen-plotter G-code in your browser, with safety simulator, free full-bed dry-run and A6 live export.",
     "featured": false
   },
   {
@@ -5427,6 +5547,102 @@
     "featured": false
   },
   {
+    "name": "TractTape",
+    "url": "https://tracttape.turleydesigns.com/",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Draw land on a satellite map to measure acres, square feet, hectares and perimeter, with free KML and KMZ import.",
+    "featured": false
+  },
+  {
+    "name": "DateBetween",
+    "url": "https://datebetween.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Count days between two dates including or excluding endpoints, with duration, business-day, weeks, nights and midpoint calculators.",
+    "featured": false
+  },
+  {
+    "name": "RechnerPlanet",
+    "url": "https://rechnerplanet.de/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Thirty-four free German online calculators for finance, math and health, with step-by-step calculation breakdowns and no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "PC Bottleneck Calculator",
+    "url": "https://pc-bottleneckcalculator.net/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Check whether your CPU or GPU limits gaming performance at 1080p, 1440p or 4K before upgrading your PC.",
+    "featured": false
+  },
+  {
+    "name": "Number Into Roman",
+    "url": "https://www.numberintoroman.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert numbers to Roman numerals and back, with step-by-step explanations, charts, a vinculum calculator and date converter.",
+    "featured": false
+  },
+  {
+    "name": "FormulaLoom",
+    "url": "https://formulaloom.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Spanish online calculators for health, finance, home and conversions, each showing its formula, worked example and sources.",
+    "featured": false
+  },
+  {
+    "name": "electroTools",
+    "url": "https://electrotools.brightcoding.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free electrical and electronics hub with 21 calculators, concepts, formulas, courses and simulators for technicians and students, no signup.",
+    "featured": false
+  },
+  {
+    "name": "Toku7 Date Lookup",
+    "url": "https://toku7.com/tools/date-lookup/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Japanese date lookup showing weekday, rokuyo, old lunar calendar, moon age, tides and seasonal markers for any entered date.",
+    "featured": false
+  },
+  {
+    "name": "InvoiceVan House Cleaning Cost Calculator",
+    "url": "https://invoicevan.com/house-cleaning-cost-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate house cleaning prices by bedrooms, bathrooms, clean type, home condition and add-ons, then create a client PDF estimate.",
+    "featured": false
+  },
+  {
+    "name": "Saudi Gratuity Calculator",
+    "url": "https://saudigratuitycalculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Saudi end-of-service calculator plus Gulf work and money tools covering GOSI, salary, overtime, final settlement and Hijri conversion, no signup.",
+    "featured": false
+  },
+  {
+    "name": "LoadedMath",
+    "url": "https://www.loadedmath.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Loaded tea caffeine calculator: add club teas, packets and coffee to see your daily total, bedtime remainder and savings.",
+    "featured": false
+  },
+  {
+    "name": "DIYCalcHQ",
+    "url": "https://diycalchq.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Thirty-five free home improvement calculators for concrete, paint, tile, gravel and roofing, each showing the formula used and worked examples.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -5840,6 +6056,14 @@
     "featured": false
   },
   {
+    "name": "Clipanimo Spotify Canvas Size Converter",
+    "url": "https://clipanimo.com/spotify-canvas/size-converter",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Convert any video or image into Spotify Canvas size, vertical 9:16 MP4 of three to eight seconds, free in your browser.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -6010,6 +6234,30 @@
     "featured": false
   },
   {
+    "name": "Hookscore",
+    "url": "https://hookscore.io/",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "description": "Audit a landing page, website security or short video for a free score and first fix; full reports are paid.",
+    "featured": false
+  },
+  {
+    "name": "Cortex Studio GEO Audit",
+    "url": "https://cortexstudio.ca/en/tools/geo-audit",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Check whether ChatGPT mentions your brand or cites your website by testing three customer questions, without signing up.",
+    "featured": false
+  },
+  {
+    "name": "Domain Audit Free AI Crawler Access Checker",
+    "url": "https://domain-audit-free.timotheebusch.workers.dev/ai-crawler-access",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Compare your robots.txt policy with HTTP responses served to GPTBot, ClaudeBot, PerplexityBot and other AI crawlers, flagging CDN blocks free.",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -6127,6 +6375,22 @@
     "category": "Audio Tools",
     "pricing": "Free",
     "description": "Plays timed cleaning tones through your phone speaker in the browser to help loosen light dust and water droplets, no account needed.",
+    "featured": false
+  },
+  {
+    "name": "Chroma Pocket",
+    "url": "https://haidood.github.io/chroma-release/pocket/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Free browser music studio with eight tracks, synth and drum sounds, step sequencing, presets and live jam controls.",
+    "featured": false
+  },
+  {
+    "name": "Subwoofer Bass Simulator",
+    "url": "https://subwooferbasssimulator.com/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Generate 20Hz to 200Hz bass tones and logarithmic sweeps in your browser with presets, waveform modes and a vibrating speaker visualizer.",
     "featured": false
   },
   {
@@ -6546,6 +6810,62 @@
     "featured": false
   },
   {
+    "name": "RedactFrame",
+    "url": "https://redactframe.com/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Blur faces, license plates, emails and secrets in videos locally in your browser, with free exports up to thirty seconds.",
+    "featured": false
+  },
+  {
+    "name": "StoreCSV",
+    "url": "https://storecsv.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Convert messy supplier Excel and CSV sheets into import-ready Shopify product CSVs locally in your browser, with nothing uploaded.",
+    "featured": false
+  },
+  {
+    "name": "VoxSheet",
+    "url": "https://voxsheet.com/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Browser toolbox with PDF, image, calculator, text and business tools that work instantly without signup or installation.",
+    "featured": false
+  },
+  {
+    "name": "Yingju Toolbox",
+    "url": "https://tools.wflynn.cn/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Chinese browser toolbox with image, PDF, audio, video, text, crypto and developer tools, most processing files locally without login.",
+    "featured": false
+  },
+  {
+    "name": "ToolzyVers",
+    "url": "https://toolzyvers.blogspot.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Sixteen free browser tools including PDF and Word conversion, QR codes, image tools and calculators, with no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "XLSX Viewer + XLSX to CSV/JSON by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/file/xlsx-viewer",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Open XLSX, XLSM or ODS files in your browser, audit hidden sheets, search contents and export CSV or JSON without uploading.",
+    "featured": false
+  },
+  {
+    "name": "QuietDesk",
+    "url": "https://fogstudiokr-lgtm.github.io/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Thirteen free browser-only tools for PDFs, invoices, timesheets and plate costs, with no uploads, accounts or watermarks required.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -6834,6 +7154,46 @@
     "featured": false
   },
   {
+    "name": "Toolocally HEIC to JPG",
+    "url": "https://toolocally.com/heic-to-jpg/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Batch convert HEIC and HEIF photos to JPG locally in your browser, choosing quality and downloading individually or as ZIP.",
+    "featured": false
+  },
+  {
+    "name": "Headbop Maker",
+    "url": "https://headbop-maker.net/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Turn one photo, pet picture or drawing into a beat-synced head-bob video in your browser, with a free basic export.",
+    "featured": false
+  },
+  {
+    "name": "Passport Visa Photo Studio",
+    "url": "https://passportvisaphotostudio.com/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Create passport, visa and ID photos with country size presets and free browser checks; HD download and print sheet cost extra.",
+    "featured": false
+  },
+  {
+    "name": "VTT Token Studio",
+    "url": "https://vtttoken.com/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Frame RPG character art into virtual-tabletop tokens and export transparent PNG or WebP for Roll20 and Foundry, no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "RoRoTo Image Compress",
+    "url": "https://roroto.com/tools/image-compress/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG, PNG and WebP images in your browser with quality, target-size and max-edge controls, including batch ZIP download, no upload.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
@@ -6864,8 +7224,21 @@
     "pricing": "Free",
     "description": "Free calculators for dogs, cats, fish and birds covering age, feeding, calories, pregnancy, weight and care costs, with formulas and worked examples shown.",
     "featured": false
+  },
+  {
+    "name": "PawNameHub Pet Name Generator",
+    "url": "https://pawnamehub.com/pet-name-generator/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Generate dog and cat name ideas by pet, gender and style, with meanings or origin notes and favourites you can save.",
+    "featured": false
+  },
+  {
+    "name": "PetCalcHQ",
+    "url": "https://petcalchq.com/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
+    "featured": false
   }
 ]
-
-
-

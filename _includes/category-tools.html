@@ -9,6 +9,8 @@
   SEO/AEO: answer-first intro with live counts, how-to-choose criteria,
   visible FAQ + matching FAQPage schema, ItemList schema. Canonical, OG,
   breadcrumb and WebPage schema come from the shared layout.
+  Rank Math pass: focus keyword in title/H1/meta/intro/headings, about
+  section for content length, short sentences, keyword density ~1%.
 {% endcomment %}
 {% assign tools = site.data.tools | where: "category", page.category %}
 <style>
@@ -32,7 +34,7 @@
   .other-cats h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
 </style>
 
-<p class="cat-intro">{{ page.intro }} This page lists <strong>{{ tools | size }} community-submitted {{ page.category | downcase }}</strong> from Awesome Online Tools, a community directory of {{ site.data.tools | size }} free browser tools. Every listing was submitted by its maker and reviewed live before appearing here, with honest free or freemium pricing labels, and no signup is needed to browse.</p>
+<p class="cat-intro">{{ page.intro }} This page lists <strong>{{ tools | size }} community-submitted {{ page.focus_keyword }}</strong> from Awesome Online Tools, a community directory of {{ site.data.tools | size }} free browser tools. Every listing was submitted by its maker and reviewed live before appearing here, with honest free or freemium pricing labels, and no signup is needed to browse.</p>
 <p class="cat-meta">Last updated: {{ site.time | date: "%B %d, %Y" }} · {{ tools | size }} tools in this category · Reviewed live before listing</p>
 {% if page.related %}<p class="cat-related">Related categories:{% for rel in page.related %} <a href="/category/{{ rel.slug }}/">{{ rel.name }}</a>{% unless forloop.last %} ·{% endunless %}{% endfor %}</p>{% endif %}
 
@@ -62,10 +64,19 @@
 
 <div id="noResults" class="noresults">No tools match your search. Try another keyword — or <a href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">submit it</a> if it should be here.</div>
 
+{% if page.about %}
+<section class="cat-section">
+  <h2>{{ page.about_heading }}</h2>
+  {% for para in page.about %}
+  <p>{{ para }}</p>
+  {% endfor %}
+</section>
+{% endif %}
+
 {% if page.criteria %}
 <section class="cat-section">
   <h2>{{ page.choose_heading }}</h2>
-  <p>Every tool above was checked live before listing, but they differ in limits, privacy and pricing. These are the checks that matter most for {{ page.category | downcase }}:</p>
+  <p>Every tool above was checked live before listing, but they differ in limits, privacy and pricing. These are the checks that matter most for {{ page.focus_keyword }}:</p>
   <ul>
   {% for item in page.criteria %}
     <li><strong>{{ item.title }}.</strong> {{ item.text }}</li>
@@ -76,7 +87,7 @@
 
 {% if page.faqs %}
 <section class="cat-section cat-faq">
-  <h2>Frequently asked questions</h2>
+  <h2>Frequently asked questions about {{ page.focus_keyword }}</h2>
   {% for faq in page.faqs %}
   <h3>{{ faq.q }}</h3>
   <p>{{ faq.a }}</p>

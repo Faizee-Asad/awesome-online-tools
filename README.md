@@ -28,6 +28,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Doviren](https://hub.piccalc.com/) — Free browser tools for IP and DNS lookup, WebRTC checks, calculators, converters and generators, with input processed locally and no sign-up required. _Free_
 - [ProxyVendors Exit IP Check](https://proxyvendors.com/ip-check) — Check your public exit IP address, geolocation, network ASN, IPv4/IPv6 connectivity and WebRTC leak exposure in browser. _Free_
 - [LAN Speed Test by file.tc](https://www.file.tc/lan-speed-test.html) — Measure real transfer speed between two of your own devices over Wi-Fi or cable by pairing them with a QR code. _Free_
+- [WhoseNo](https://www.whoseno.com/) — Look up unknown phone numbers to see caller details, line type, carrier information and community spam reports before calling back. _Free_
 
 ### Image Tools
 
@@ -303,6 +304,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Hard Money Loan Calculator](https://usecoverline.com/calculators/hard-money-loan/) — Size a flip loan with points, fees and interest to see all-in annual cost and cash the deal needs. _Free_
 - [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) — Chrome extension auditing missing Amazon EU and UK VAT invoices, exporting PDF ZIP archives and four-sheet Excel summaries locally. _Freemium_
 - [FeeCraft](https://feecraftcalcu.com/) — Thirty-six free fee calculators for freelancers and sellers covering PayPal, Stripe, Wise, Upwork, Fiverr, eBay and Etsy, running in your browser. _Free_
+- [HoursLeft Retainer Calculator](https://hoursleft.shabsand.com/retainer-calculator) — Calculate retainer hour rollover, expiry and overage billing month by month from your retainer terms and hours used, free. _Free_
+- [Pure Gold Calculator](https://puregoldcalculator.com/) — Estimate melt value of gold jewellery, scrap gold and coins from live spot prices, with price per gram by karat. _Free_
 
 ### Developer Tools
 
@@ -693,6 +696,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [DewPointMath](https://dewpointmath.com/) — Calculate dew point from temperature and humidity, compare it with surface temperature for condensation risk, and export results as CSV. _Free_
 - [SteelBOMCalc](https://steelbomcalc.com/) — Estimate steel plate, pipe, tubing, bar and beam weights, combine line items and export a bill of materials with truckload totals. _Free_
 - [CalcDaily](https://calcdaily.app/) — Use forty-two free calculators for dates, money, health and maths that run instantly in your browser without signing up or uploading data. _Free_
+- [DrawFence Fence Planner](https://drawfence.com/tools/fence-planner) — Draw a fence on a satellite map, add gates, and get total footage, a materials list and a price range free. _Free_
+- [Standard Deviation Calculator](https://thestandarddeviationcalculator.com/) — Calculate sample and population standard deviation with variance, z-scores, quartiles and step-by-step working, free in your browser. _Free_
 
 ### AI Tools
 
@@ -914,6 +919,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [ConvertEasy PDF Editor](https://pdf-editor.converteasy.online/) — Edit, sign, highlight, merge, split, compress and convert PDFs with twenty-one free browser tools, including JPG, Word and Excel conversions. _Free_
 - [Finrowly](https://finrowly.com/) — Convert bank statement and credit card PDFs into Excel or CSV in your browser, checking balances and duplicates before downloading the export. _Freemium_
 - [PDF2gos](https://pdf2gos.pages.dev/) — Convert, create, scan, sign and manage PDFs with thirty-three free browser tools, including photo resizing to target kilobyte sizes, no sign-up. _Free_
+- [PubOpen](https://pub.shabsand.com/en) — Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment. _Freemium_
 
 ### Productivity Tools
 
@@ -1012,6 +1018,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps with sourced facts on ownership, country, self-hosting and free plans, without signing in. _Free_
 - [GPS Speedometer](https://www.gpsspeedometer.net/) — Live GPS speedometer showing your current speed in the browser, free with no app install or signup required. _Free_
 - [DailyFate](https://dahdaw213.github.io/dailyfate-site/app/) — Daily energy check-ins with four local companion voices, two-minute atomic habits and tarot, rune and I Ching draws, stored on your device. _Freemium_
+- [CSV to Shopify Import — column mapper](https://chrome-extensions-galore-lg.loomyloo.app/tools/csv-to-shopify.html) — Map supplier CSV columns to Shopify product format in your browser and download an import-ready file, free for 200 products. _Freemium_
+- [Clean a SharePoint link](https://ksj.lv/en/sharepoint-tools/clean-sharepoint-link/) — Turn a long SharePoint or OneDrive address into a short direct link to the same file or folder, in your browser. _Free_
 
 ### Travel Tools
 
@@ -1098,6 +1106,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [VisualNest Schema Generator](https://visualnest.si/lab/schema-generator) — Generate JSON-LD schema markup and an llms.txt file from a form in your browser, then copy code to your website. _Free_
 - [Toolesh Slug Generator](https://toolesh.com/slug-generator/) — Convert titles into clean SEO-friendly URL slugs instantly in your browser, with bulk mode, stop-word removal and text download. _Free_
 - [LaunchYay website check](https://launchyay.com/check) — Check what link previews, Google and AI tools get from your page, and see what to fix before launching. _Free_
+- [MiAIDigitalLab N-gram Analyzer](https://miaidigitallab.com/tools/search-term-ngram-analyzer/) — Group Google Ads search terms by one, two and three word phrases to find wasted spend and build negative keyword lists. _Free_
 
 ### Social Media Tools
 
@@ -1137,6 +1146,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [TikTok MP3 Downloader](https://sssttk.com/tiktok-mp3-downloader/) — Paste a public TikTok video link to convert its sound into an MP3 file and download it in your browser. _Free_
 - [phpBB Web Discord Timestamp Generator](https://www.phpbbweb.com/) — Turn a date, time and time zone into Discord timestamp codes in all seven formats, with a live preview. _Free_
 - [Dopamine Fortune Korean Personality Test](https://treo66243-ctrl.github.io/dopamine-test/) — Korean-language ten-question personality fortune test about daily dopamine habits, with five result types and a shareable result card. _Free_
+- [SnapTik](https://snaptiktik.com/) — Save supported public TikTok videos, photos and slideshows that you own or have permission to download, without creating an account. _Free_
 
 ### Audio Tools
 

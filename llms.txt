@@ -1,0 +1,30 @@
+# Awesome Online Tools
+
+> Awesome Online Tools is a free community directory of 1,100+ browser tools at awesome-online-tools.com. Every tool is submitted by its maker through GitHub, reviewed live before listing, and labelled with honest free or freemium pricing. Listings are free; no badge or reciprocal link is required. The directory is maintained by UtilzyHub.
+
+## Categories
+
+- [Best Free Calculator Tools](https://awesome-online-tools.com/category/calculator-tools/): Health, maths, date, percentage and everyday online calculators.
+- [Best Free Finance Tools](https://awesome-online-tools.com/category/finance-tools/): Loan, EMI, mortgage, tax, savings and investment calculators.
+- [Best Free Image Tools](https://awesome-online-tools.com/category/image-tools/): Compress, resize, convert and edit images online.
+- [Best Free Productivity Tools](https://awesome-online-tools.com/category/productivity-tools/): Timers, planners, converters and everyday utilities.
+- [Best Free Education Tools](https://awesome-online-tools.com/category/education-tools/): GPA and grade calculators, attendance and study tools.
+- [Best Free Developer Tools](https://awesome-online-tools.com/category/developer-tools/): JSON formatters, encoders, decoders and generators.
+- [Best Free PDF Tools](https://awesome-online-tools.com/category/pdf-tools/): Merge, split, compress and convert PDF files online.
+- [Best Free Writing Tools](https://awesome-online-tools.com/category/writing-tools/): Word counters, text formatters and writing utilities.
+- [Best Free Social Media Tools](https://awesome-online-tools.com/category/social-media-tools/): Engagement calculators and social media utilities.
+- [Best Free Design Tools](https://awesome-online-tools.com/category/design-tools/): Colour palettes, gradients, icons and templates.
+- [Best Free SEO Tools](https://awesome-online-tools.com/category/seo-tools/): Meta, keyword, sitemap and schema checkers and generators.
+- [Best Free AI Tools](https://awesome-online-tools.com/category/ai-tools/): AI generators, checkers and assistants with a genuine free tier.
+- [Best Free Audio Tools](https://awesome-online-tools.com/category/audio-tools/): Recorders, converters, trimmers and sound utilities.
+- [Best Free Travel Tools](https://awesome-online-tools.com/category/travel-tools/): Trip planners and travel cost calculators.
+- [Best Free Network Tools](https://awesome-online-tools.com/category/network-tools/): Speed tests, IP and DNS lookups, webcam and microphone tests.
+- [Best Free Pet & Animal Care Tools](https://awesome-online-tools.com/category/pets-animal-care/): Pet age, food portion and basic care calculators.
+- [Best Free Hindi Tools](https://awesome-online-tools.com/category/hindi-tools/): Hindi typing, conversion and language utilities.
+
+## Directory
+
+- [Homepage — all tools](https://awesome-online-tools.com/): Browse and search every listed tool.
+- [About](https://awesome-online-tools.com/about/): How the directory works and how listings are reviewed.
+- [Submit a tool](https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose): Free submission form on GitHub for tool makers.
+- [GitHub repository](https://github.com/utilzyhubtools/awesome-online-tools): Source data and submission history.

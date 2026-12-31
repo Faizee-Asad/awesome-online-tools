@@ -1,11 +1,15 @@
 ---
 layout: default
 title: "Best Free Pet & Animal Care Tools"
-description: "Browse free pet and animal care tools submitted by their makers — pet age, food and care calculators that run instantly in your browser."
+description: "Browse 6 free and freemium pet and animal care tools for pet age, food portions and basic care calculations. A small, growing category, reviewed before listing."
 permalink: /category/pets-animal-care/
 hide_hero: true
 category: "Pets / Animal Care"
-intro: "Pet and animal care tools help owners with everyday questions like pet age in human years, food portions and basic care calculations."
+intro: "Pets / Animal Care is a small, growing directory category for pet age calculators, food portion tools and basic care utilities. It is for pet owners who want a quick general estimate, with the understanding that this content is general information, not veterinary advice."
+choose_heading: "How to choose a pet care tool"
+criteria: [{"text": "A useful calculator asks for species, breed or size, weight and life stage, because a puppy, a senior cat and a large dog need very different estimates.", "title": "Species and breed inputs"}, {"text": "Prefer tools that state their results are general information, not veterinary advice, and that direct you to a vet for health concerns.", "title": "Clear general-information limits"}, {"text": "Portion tools should let you enter the food type or calorie content, since dry food, wet food and home diets differ a lot per cup.", "title": "Food type and calories"}, {"text": "Check that activity level and neutered status are considered where relevant, as both change daily energy needs for many pets.", "title": "Age and activity level"}]
+faqs: [{"a": "Pet care calculators can estimate a pet's age in human terms, suggest daily food portions, and help with basic care planning. They give general information for everyday decisions, not veterinary advice, so health, weight-loss or illness questions should go to your veterinarian.", "q": "What can pet care calculators help with?"}, {"a": "This is a small category, and its listings are free or freemium with honest pricing labels on each tool. You do not need a signup to browse this directory, although an individual tool might offer an account for saving a pet profile or reminders.", "q": "Are these pet tools free to use?"}, {"a": "Dog age calculators estimate human-equivalent years using the dog's actual age and size, because dogs mature quickly early and larger breeds age faster later. The result is an approximation for understanding life stage, not a precise measure of an individual dog's health.", "q": "How is a dog's age calculated in human years?"}, {"a": "The right portion depends on species, weight, age, activity and the calorie content of the specific food, so use the package guide and a portion calculator together. This is general information, not veterinary advice; ask a vet if your pet gains or loses weight unexpectedly.", "q": "How much food should I feed my pet?"}, {"a": "See a veterinarian promptly for illness, injury, appetite loss, vomiting, breathing difficulty or sudden behaviour change, rather than relying on any online tool. Calculators suit routine estimates only, and they cannot examine your pet or replace professional veterinary advice for your individual pet.", "q": "When should I see a vet instead of using a calculator?"}]
+related: [{"name": "Calculator Tools", "slug": "calculator-tools"}, {"name": "Education Tools", "slug": "education-tools"}]
 ---
 
 {% include category-tools.html %}

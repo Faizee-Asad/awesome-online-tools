@@ -1,11 +1,15 @@
 ---
 layout: default
 title: "Best Free Network Tools"
-description: "Browse free network tools submitted by their makers — speed tests, IP and DNS lookups, webcam and microphone tests that run instantly in your browser."
+description: "Use 11 free and freemium network tools for speed tests, IP and DNS lookups, and webcam or microphone tests. Community-submitted and reviewed before listing."
 permalink: /category/network-tools/
 hide_hero: true
 category: "Network Tools"
-intro: "Network tools help you check your connection and devices without installing anything — internet speed, IP address, DNS records, webcam, microphone and similar quick tests."
+intro: "Network Tools is a directory category for internet speed tests, IP and DNS lookups, and webcam and microphone tests. It is for anyone troubleshooting a connection, preparing for a video call, or checking basic network details from the browser."
+choose_heading: "How to choose a network tool"
+criteria: [{"text": "Speed results vary with the distance to the test server, so prefer tools that let you choose a nearby server and repeat the test.", "title": "Test server distance"}, {"text": "Webcam and microphone tests need browser permission to access your camera and mic; allow it only for the test, then revoke it if you prefer.", "title": "Browser permissions needed"}, {"text": "An IP lookup reveals your public address and approximate location to the site, so avoid pasting private addresses or internal hostnames into public tools.", "title": "Privacy of IP lookups"}, {"text": "Check whether a test reports download, upload, ping and jitter, since a fast download speed alone does not mean smooth video calls or gaming.", "title": "What the result measures"}]
+faqs: [{"a": "Close downloads and streaming, connect close to your router or by cable if possible, then run the test two or three times and compare results. Note download, upload and ping together, because one unusually high or low run rarely reflects your normal connection.", "q": "How do I test my internet speed accurately?"}, {"a": "Tools in this category are free or freemium, with honest pricing labels on each listing, and no signup is needed to browse the directory. Basic speed, IP, DNS, webcam and microphone tests are commonly available free, while advanced monitoring may sit behind a paid plan.", "q": "Are these network tools free to use?"}, {"a": "An IP lookup typically shows your public IP address, internet provider and an approximate location based on that address. It does not show your exact home address, but you should still avoid sharing your public IP publicly without a reason.", "q": "What does an IP address lookup show?"}, {"a": "The usual causes are denied browser permission, another app already using the camera or mic, or the wrong device selected in settings. Allow access when prompted, close other calling apps, choose the correct device, and reload the test page before trying again.", "q": "Why is my webcam or microphone test not working?"}, {"a": "A DNS lookup shows the records that connect a domain name to servers, such as its IP address and mail settings. It helps diagnose why a website or email is not resolving, and to confirm that a recent DNS change has taken effect.", "q": "What is a DNS lookup used for?"}]
+related: [{"name": "Developer Tools", "slug": "developer-tools"}, {"name": "SEO Tools", "slug": "seo-tools"}, {"name": "Productivity Tools", "slug": "productivity-tools"}]
 ---
 
 {% include category-tools.html %}

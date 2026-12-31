@@ -920,6 +920,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Finrowly](https://finrowly.com/) — Convert bank statement and credit card PDFs into Excel or CSV in your browser, checking balances and duplicates before downloading the export. _Freemium_
 - [PDF2gos](https://pdf2gos.pages.dev/) — Convert, create, scan, sign and manage PDFs with thirty-three free browser tools, including photo resizing to target kilobyte sizes, no sign-up. _Free_
 - [PubOpen](https://pub.shabsand.com/en) — Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment. _Freemium_
+- [FilerTools](https://filertools.com) — 255+ free browser-local PDF, image, ZIP and Office tools with zero file upload, no sign-up, no watermarks and exact-KB compression. _Free_
 
 ### Productivity Tools
 

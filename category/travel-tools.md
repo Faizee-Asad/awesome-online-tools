@@ -1,11 +1,15 @@
 ---
 layout: default
 title: "Best Free Travel Tools"
-description: "Browse free travel tools submitted by their makers — trip cost calculators, planners and converters that run instantly in your browser."
+description: "Explore 19 free and freemium travel tools for trip planning, cost calculators and travel utilities. Community-submitted, live-reviewed, no signup to browse."
 permalink: /category/travel-tools/
 hide_hero: true
 category: "Travel Tools"
-intro: "Travel tools help you plan and budget a trip: estimating costs, converting currencies and units, and comparing options before you book."
+intro: "Travel Tools is a directory category for trip planners, travel cost calculators and practical utilities for journeys. It helps travellers, students and families estimate budgets, organise plans and check details before booking or setting off."
+choose_heading: "How to choose a travel tool"
+criteria: [{"text": "Check whether a calculator includes fuel, tolls, food, stays and activities, or only one part of the trip, so totals are not misleadingly low.", "title": "Costs included in estimates"}, {"text": "Look for your currency, and kilometres or miles as needed, because converting every result by hand invites errors in a travel budget.", "title": "Currency and unit support"}, {"text": "A useful planner lets you set travel dates, number of travellers and rooms, since per-person and per-night costs change the total significantly.", "title": "Dates and group size"}, {"text": "Treat online estimates as planning figures, not quotes, and confirm live fares, entry fees and exchange rates before you pay for anything.", "title": "How current prices are"}]
+faqs: [{"a": "Online travel tools help you plan routes and itineraries, estimate trip costs, split expenses and check practical details before you travel. They are best for comparing options and building a realistic budget, while final bookings and prices should always be confirmed with the provider.", "q": "What are online travel tools useful for?"}, {"a": "Listings here are free or freemium with honest pricing labels, and you need no signup to browse this directory. Some individual tools may require an account to save an itinerary or unlock extra features, so check the label and the tool page before planning around it.", "q": "Are these travel tools free, and do I need signup?"}, {"a": "A travel cost calculator is only as accurate as the prices and distances you enter, so it gives an estimate rather than a guaranteed total. Add a buffer for price changes, local transport and small daily expenses, then verify major costs like stays and tickets separately.", "q": "How accurate is a travel cost calculator?"}, {"a": "Record who paid for each shared cost, mark which travellers shared it, and let a splitter calculate who owes whom at the end. Keeping receipts or notes for hotels, fuel and meals makes the final settlement easier and avoids arguments after the trip.", "q": "How do I split travel expenses with friends?"}, {"a": "Check dates, cancellation terms, baggage or room details, and the full price including taxes and fees before you pay. Save the confirmation, verify names match your ID, and re-check entry or visa requirements for your destination from an official source.", "q": "What should I check before booking a trip online?"}]
+related: [{"name": "Calculator Tools", "slug": "calculator-tools"}, {"name": "Finance Tools", "slug": "finance-tools"}, {"name": "Productivity Tools", "slug": "productivity-tools"}]
 ---
 
 {% include category-tools.html %}

@@ -88,6 +88,14 @@
     "featured": false
   },
   {
+    "name": "WhoseNo",
+    "url": "https://www.whoseno.com/",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Look up unknown phone numbers to see caller details, line type, carrier information and community spam reports before calling back.",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -1600,6 +1608,22 @@
     "category": "Finance Tools",
     "pricing": "Free",
     "description": "Thirty-six free fee calculators for freelancers and sellers covering PayPal, Stripe, Wise, Upwork, Fiverr, eBay and Etsy, running in your browser.",
+    "featured": false
+  },
+  {
+    "name": "HoursLeft Retainer Calculator",
+    "url": "https://hoursleft.shabsand.com/retainer-calculator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate retainer hour rollover, expiry and overage billing month by month from your retainer terms and hours used, free.",
+    "featured": false
+  },
+  {
+    "name": "Pure Gold Calculator",
+    "url": "https://puregoldcalculator.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Estimate melt value of gold jewellery, scrap gold and coins from live spot prices, with price per gram by karat.",
     "featured": false
   },
   {
@@ -3284,6 +3308,14 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Convert, create, scan, sign and manage PDFs with thirty-three free browser tools, including photo resizing to target kilobyte sizes, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "PubOpen",
+    "url": "https://pub.shabsand.com/en",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert Microsoft Publisher .pub files to PDF online without Publisher installed; one file free, whole folders by one-time payment.",
     "featured": false
   },
   {
@@ -6899,6 +6931,22 @@
     "featured": false
   },
   {
+    "name": "DrawFence Fence Planner",
+    "url": "https://drawfence.com/tools/fence-planner",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Draw a fence on a satellite map, add gates, and get total footage, a materials list and a price range free.",
+    "featured": false
+  },
+  {
+    "name": "Standard Deviation Calculator",
+    "url": "https://thestandarddeviationcalculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate sample and population standard deviation with variance, z-scores, quartiles and step-by-step working, free in your browser.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -7376,6 +7424,14 @@
     "featured": false
   },
   {
+    "name": "SnapTik",
+    "url": "https://snaptiktik.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Save supported public TikTok videos, photos and slideshows that you own or have permission to download, without creating an account.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -7599,6 +7655,14 @@
     "category": "SEO Tools",
     "pricing": "Free",
     "description": "Check what link previews, Google and AI tools get from your page, and see what to fix before launching.",
+    "featured": false
+  },
+  {
+    "name": "MiAIDigitalLab N-gram Analyzer",
+    "url": "https://miaidigitallab.com/tools/search-term-ngram-analyzer/",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Group Google Ads search terms by one, two and three word phrases to find wasted spend and build negative keyword lists.",
     "featured": false
   },
   {
@@ -8407,6 +8471,22 @@
     "category": "Productivity Tools",
     "pricing": "Freemium",
     "description": "Daily energy check-ins with four local companion voices, two-minute atomic habits and tarot, rune and I Ching draws, stored on your device.",
+    "featured": false
+  },
+  {
+    "name": "CSV to Shopify Import — column mapper",
+    "url": "https://chrome-extensions-galore-lg.loomyloo.app/tools/csv-to-shopify.html",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Map supplier CSV columns to Shopify product format in your browser and download an import-ready file, free for 200 products.",
+    "featured": false
+  },
+  {
+    "name": "Clean a SharePoint link",
+    "url": "https://ksj.lv/en/sharepoint-tools/clean-sharepoint-link/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Turn a long SharePoint or OneDrive address into a short direct link to the same file or folder, in your browser.",
     "featured": false
   },
   {

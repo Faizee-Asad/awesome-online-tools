@@ -1,0 +1,125 @@
+{% comment %}
+  Best-tools listicle body. Editorial picks (URL, best-for label and review)
+  live in each best/*.md stub; name, description and pricing are pulled
+  from _data/tools.json by exact URL so directory corrections flow through.
+  Card markup matches the homepage/category cards, so the layout favorites
+  star and search filter work here without extra JavaScript.
+{% endcomment %}
+{% assign category_tools = site.data.tools | where: "category", page.category %}
+<style>
+  .wrap.page{max-width:1160px}
+  .best-intro{color:var(--muted);max-width:800px;margin:0 0 6px}
+  .best-intro strong{color:var(--text)}
+  .best-meta{color:var(--muted);font-size:13px;margin:0 0 6px}
+  .best-related{color:var(--muted);max-width:800px;margin:0 0 6px}
+  .best-section{margin:44px 0 6px;max-width:840px}
+  .best-section h2{font-size:23px;margin:0 0 10px;letter-spacing:-.01em}
+  .best-section p{color:var(--muted);margin:0 0 12px}
+  .best-section ul{margin:0;padding-left:20px;color:var(--muted)}
+  .best-section li{margin:0 0 10px}
+  .best-section li strong{color:var(--text)}
+  .quick-picks{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:26px 0 6px;max-width:840px}
+  .quick-picks h2{font-size:21px;margin:0 0 10px;letter-spacing:-.01em}
+  .quick-picks ol{margin:0;padding-left:22px;color:var(--muted)}
+  .quick-picks li{margin:0 0 8px}
+  .quick-picks li strong{color:var(--text)}
+  .rank{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;background:var(--surface2);color:var(--accent-ink);font-size:13px;font-weight:800;flex-shrink:0}
+  .best-for{font-size:13px;font-weight:700;color:var(--accent-ink)}
+  .best-dir-desc{font-size:13px}
+  .best-faq h3{font-size:17px;margin:22px 0 6px;letter-spacing:-.01em}
+  .best-faq p{color:var(--muted);margin:0}
+</style>
+
+<p class="best-intro">{{ page.intro }} Awesome Online Tools is a community directory of {{ site.data.tools | size }} browser tools. This shortlist of {{ page.focus_keyword }} comes from its {{ category_tools | size }} listed {{ page.category | downcase }}. Each tool was submitted by its maker and reviewed live before listing.</p>
+<p class="best-meta">Last updated: {{ site.time | date: "%B %d, %Y" }} · 10 editorial picks from {{ category_tools | size }} listed tools · No paid placements</p>
+<p class="best-related">Want the full list instead? Browse <a href="/category/{{ page.category_slug }}/">all {{ category_tools | size }} {{ page.category | downcase }}</a>, return to the <a href="/">homepage</a>, or compare our other shortlists:{% for rel in page.related_listicles %} <a href="{{ rel.url }}">{{ rel.name }}</a>{% unless forloop.last %} ·{% endunless %}{% endfor %}.</p>
+
+<section class="quick-picks">
+  <h2>Quick picks: {{ page.focus_keyword }} at a glance</h2>
+  <p class="best-intro">{{ page.quick_intro }}</p>
+  <ol>
+  {% for pick in page.picks limit: 3 %}
+    {% assign tool = site.data.tools | where: "url", pick.url | first %}
+    <li><strong><a href="{{ tool.url }}">{{ tool.name | escape }}</a></strong> — {{ pick.best_for }}. {{ pick.quick }}</li>
+  {% endfor %}
+  </ol>
+</section>
+
+<div class="toolbar">
+  <input id="toolSearch" class="search" type="search" placeholder="🔍 Search these 10 tools…" aria-label="Search these 10 tools">
+</div>
+
+<section class="cat" id="top-10">
+  <h2>The 10 {{ page.focus_keyword }} <span class="count">· editorial picks</span></h2>
+  <div class="grid">
+  {% for pick in page.picks %}
+    {% assign tool = site.data.tools | where: "url", pick.url | first %}
+    {% assign domain = tool.url | remove: "https://" | remove: "http://" | split: "/" | first %}
+    <div class="tool">
+      <div class="tool-head">
+        <span class="rank">{{ forloop.index }}</span>
+        <img src="https://www.google.com/s2/favicons?domain={{ domain }}&sz=64" alt="{{ tool.name | escape }} icon" width="22" height="22" loading="lazy">
+        <a class="tool-name" href="{{ tool.url }}">{{ tool.name | escape }}</a>
+      </div>
+      <div class="best-for">Best for: {{ pick.best_for | escape }}</div>
+      <p>{{ pick.review | escape }}</p>
+      <p class="best-dir-desc">{{ tool.description | escape }}</p>
+      <div class="meta">
+        <span class="price">{{ tool.pricing | escape }}</span>
+        <a class="visit" href="{{ tool.url }}">Visit →</a>
+      </div>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+
+<div id="noResults" class="noresults">No tools match your search. Try another keyword, or browse <a href="/category/{{ page.category_slug }}/">all {{ category_tools | size }} {{ page.category | downcase }}</a>.</div>
+
+<section class="best-section">
+  <h2>{{ page.choose_heading }}</h2>
+  <p>{{ page.choose_intro }}</p>
+  <ul>
+  {% for item in page.criteria %}
+    <li><strong>{{ item.title }}.</strong> {{ item.text }}</li>
+  {% endfor %}
+  </ul>
+  <p>{{ page.choose_outro }}</p>
+</section>
+
+<section class="best-section best-faq">
+  <h2>Frequently asked questions about {{ page.focus_keyword }}</h2>
+  {% for faq in page.faqs %}
+  <h3>{{ faq.q }}</h3>
+  <p>{{ faq.a }}</p>
+  {% endfor %}
+</section>
+
+<section class="best-section">
+  <h2>Explore more tools</h2>
+  <p>However, ten picks cannot cover every niche need. Therefore, browse <a href="/category/{{ page.category_slug }}/">all {{ category_tools | size }} {{ page.category | downcase }}</a> for the complete directory list. Also compare {% for rel in page.related_listicles %}<a href="{{ rel.url }}">{{ rel.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}, or search every tool from the <a href="/">Awesome Online Tools homepage</a>.</p>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "numberOfItems": {{ page.picks | size }},
+  "itemListElement": [
+    {% for pick in page.picks %}{% assign tool = site.data.tools | where: "url", pick.url | first %}{ "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ tool.name | jsonify }}, "url": {{ tool.url | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for faq in page.faqs %}{ "@type": "Question", "name": {{ faq.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ faq.a | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>

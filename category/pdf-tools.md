@@ -15,4 +15,6 @@ faqs: [{"q": "How do I merge PDF files online for free?", "a": "Upload your PDFs
 related: [{"name": "Image Tools", "slug": "image-tools"}, {"name": "Productivity Tools", "slug": "productivity-tools"}, {"name": "Education Tools", "slug": "education-tools"}]
 ---
 
+<p><strong>Short on time?</strong> See our editorial shortlist: <a href="/best/free-pdf-tools/">10 Best Free PDF Tools in 2027</a>.</p>
+
 {% include category-tools.html %}

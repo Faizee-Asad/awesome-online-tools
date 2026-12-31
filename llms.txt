@@ -22,6 +22,13 @@
 - [Best Free Pet & Animal Care Tools](https://awesome-online-tools.com/category/pets-animal-care/): Pet age, food portion and basic care calculators.
 - [Best Free Hindi Tools](https://awesome-online-tools.com/category/hindi-tools/): Hindi typing, conversion and language utilities.
 
+## Best tools shortlists
+
+- [10 Best Free PDF Tools](https://awesome-online-tools.com/best/free-pdf-tools/): Editorial top 10 for merging, splitting, compressing, converting and signing PDFs.
+- [10 Best Free Image Tools](https://awesome-online-tools.com/best/free-image-tools/): Editorial top 10 for compressing, resizing, converting and editing images.
+- [10 Best Free AI Tools](https://awesome-online-tools.com/best/free-ai-tools/): Editorial top 10 AI tools with genuine free tiers and clear limits.
+- [10 Best Free Developer Tools](https://awesome-online-tools.com/best/free-developer-tools/): Editorial top 10 for JSON, encoding, regex, APIs and debugging.
+
 ## Directory
 
 - [Homepage — all tools](https://awesome-online-tools.com/): Browse and search every listed tool.

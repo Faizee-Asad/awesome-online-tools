@@ -1595,6 +1595,14 @@
     "featured": false
   },
   {
+    "name": "FeeCraft",
+    "url": "https://feecraftcalcu.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Thirty-six free fee calculators for freelancers and sellers covering PayPal, Stripe, Wise, Upwork, Fiverr, eBay and Etsy, running in your browser.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -2756,6 +2764,14 @@
     "featured": false
   },
   {
+    "name": "NC Viewer",
+    "url": "https://gravnest.com/tools/nc-viewer",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Explore three-axis CNC toolpaths in your browser, inspect G-code rapids, feeds and arcs, and export a path report without signing up.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -3244,6 +3260,30 @@
     "category": "PDF Tools",
     "pricing": "Freemium",
     "description": "Fill PDF forms, add signatures and dates, permanently redact text, and merge, split or compress PDFs entirely in-browser.",
+    "featured": false
+  },
+  {
+    "name": "ConvertEasy PDF Editor",
+    "url": "https://pdf-editor.converteasy.online/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Edit, sign, highlight, merge, split, compress and convert PDFs with twenty-one free browser tools, including JPG, Word and Excel conversions.",
+    "featured": false
+  },
+  {
+    "name": "Finrowly",
+    "url": "https://finrowly.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert bank statement and credit card PDFs into Excel or CSV in your browser, checking balances and duplicates before downloading the export.",
+    "featured": false
+  },
+  {
+    "name": "PDF2gos",
+    "url": "https://pdf2gos.pages.dev/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Convert, create, scan, sign and manage PDFs with thirty-three free browser tools, including photo resizing to target kilobyte sizes, no sign-up.",
     "featured": false
   },
   {
@@ -3953,6 +3993,14 @@
     "featured": false
   },
   {
+    "name": "SlidesFetch",
+    "url": "https://slidesfetch.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Download public SlideShare presentations as PDF, PPT or PPTX by pasting the link, choosing slides and quality, without signing up.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -4370,6 +4418,30 @@
     "featured": false
   },
   {
+    "name": "GPX Viewer + Privacy Trimmer",
+    "url": "https://www.toolsofweb.com/tools/file/gpx-viewer",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "View GPX routes in your browser with distance, moving time, elevation, splits and heart rate, then trim private home points before sharing.",
+    "featured": false
+  },
+  {
+    "name": "TripShelf",
+    "url": "https://tripshelf.pages.dev/?lang=en",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Plan trips across twenty-one countries and seventy-three cities with day-by-day itineraries, estimated costs and booking links, without signing up.",
+    "featured": false
+  },
+  {
+    "name": "Seoul Shelf",
+    "url": "https://seoulshelf-tools.pages.dev/?lang=en",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Plan Korea trips with two hundred seventy suggested itineraries across twenty-four regions, day-by-day routes and estimated daily costs, without signing up.",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
@@ -4575,6 +4647,30 @@
     "category": "Design Tools",
     "pricing": "Freemium",
     "description": "Check Meta Feed, Stories and Reels ad dimensions and aspect ratios, and preview UI safe zones on local images privately.",
+    "featured": false
+  },
+  {
+    "name": "Website Themes Hub",
+    "url": "https://huain12.github.io/website-themes-hub/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Browse eighteen free responsive HTML website templates with live demos and instant zip downloads for business, portfolio, blog, shop and landing pages.",
+    "featured": false
+  },
+  {
+    "name": "Pixelnit Image to Crochet Pattern",
+    "url": "https://pixelnit.com/image-to-crochet-pattern",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Convert JPG, PNG or WebP photos into crochet tapestry grid charts with two to sixteen colours, written rows and printable exports locally.",
+    "featured": false
+  },
+  {
+    "name": "VelvetSeal",
+    "url": "https://seal.deepfundai.com/",
+    "category": "Design Tools",
+    "pricing": "Freemium",
+    "description": "Seal digital keepsake letters into shareable URL links with wax-seal unsealing, recipient-timezone midnight locks and local Polaroid photo previews, no signup.",
     "featured": false
   },
   {
@@ -6755,6 +6851,54 @@
     "featured": false
   },
   {
+    "name": "Bowlsmith Segmented Bowl Turning Calculator",
+    "url": "https://apps.newideas.cc/bowlsmith/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate segmented woodturning miter angles, segment edge lengths, strip widths, saw kerf and wood totals in fractional inches or millimetres, with exports.",
+    "featured": false
+  },
+  {
+    "name": "Youth Baseball Pitch Count Calculator",
+    "url": "https://apps.newideas.cc/baseball-pitch-count/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Track youth baseball pitch counts and calculate mandatory Little League and USA Pitch Smart rest days with exact next eligible playing dates.",
+    "featured": false
+  },
+  {
+    "name": "CPMROASCalc",
+    "url": "https://cpmroascalc.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate advertising CPM, break-even ROAS and target acquisition cost, then compare profit and unit economics across three advertising channels.",
+    "featured": false
+  },
+  {
+    "name": "DewPointMath",
+    "url": "https://dewpointmath.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculate dew point from temperature and humidity, compare it with surface temperature for condensation risk, and export results as CSV.",
+    "featured": false
+  },
+  {
+    "name": "SteelBOMCalc",
+    "url": "https://steelbomcalc.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Estimate steel plate, pipe, tubing, bar and beam weights, combine line items and export a bill of materials with truckload totals.",
+    "featured": false
+  },
+  {
+    "name": "CalcDaily",
+    "url": "https://calcdaily.app/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Use forty-two free calculators for dates, money, health and maths that run instantly in your browser without signing up or uploading data.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -8258,6 +8402,14 @@
     "featured": false
   },
   {
+    "name": "DailyFate",
+    "url": "https://dahdaw213.github.io/dailyfate-site/app/",
+    "category": "Productivity Tools",
+    "pricing": "Freemium",
+    "description": "Daily energy check-ins with four local companion voices, two-minute atomic habits and tarot, rune and I Ching draws, stored on your device.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -8711,6 +8863,14 @@
     "category": "Image Tools",
     "pricing": "Free",
     "description": "Compress images to an exact target size such as 20KB, 50KB or 100KB, choosing output format in your browser.",
+    "featured": false
+  },
+  {
+    "name": "PixelToolHub Image Compressor",
+    "url": "https://pixeltoolhub.com/image-tools?tool=compress",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress images in your browser and download smaller files for sharing, storage and online uploads, alongside resize, crop and convert tools.",
     "featured": false
   },
   {

@@ -15,4 +15,6 @@ faqs: [{"q": "How can I compress an image without losing much quality?", "a": "A
 related: [{"name": "Design Tools", "slug": "design-tools"}, {"name": "PDF Tools", "slug": "pdf-tools"}, {"name": "Social Media Tools", "slug": "social-media-tools"}]
 ---
 
+<p><strong>Short on time?</strong> See our editorial shortlist: <a href="/best/free-image-tools/">10 Best Free Image Tools in 2027</a>.</p>
+
 {% include category-tools.html %}

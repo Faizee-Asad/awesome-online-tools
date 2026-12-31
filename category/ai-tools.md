@@ -15,4 +15,6 @@ faqs: [{"q": "Are AI tools with a free tier really free?", "a": "A real free tie
 related: [{"name": "Writing Tools", "slug": "writing-tools"}, {"name": "Image Tools", "slug": "image-tools"}, {"name": "Productivity Tools", "slug": "productivity-tools"}]
 ---
 
+<p><strong>Short on time?</strong> See our editorial shortlist: <a href="/best/free-ai-tools/">10 Best Free AI Tools in 2027</a>.</p>
+
 {% include category-tools.html %}

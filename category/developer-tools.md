@@ -15,4 +15,6 @@ faqs: [{"q": "What is the difference between a JSON formatter and a validator?",
 related: [{"name": "SEO Tools", "slug": "seo-tools"}, {"name": "Network Tools", "slug": "network-tools"}, {"name": "AI Tools", "slug": "ai-tools"}]
 ---
 
+<p><strong>Short on time?</strong> See our editorial shortlist: <a href="/best/free-developer-tools/">10 Best Free Developer Tools in 2027</a>.</p>
+
 {% include category-tools.html %}

@@ -236,6 +236,15 @@
   .cta p{color:rgba(255,255,255,.92);max-width:620px;margin:0 auto 18px}
   .cta ul{text-align:left;max-width:520px;margin:0 auto 22px;color:rgba(255,255,255,.95)}
   .noresults{display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:16px}
+  /* Favorites (star button on cards + filter toggle; injected by layout JS) */
+  .fav-btn{margin-left:auto;flex-shrink:0;width:34px;height:34px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:19px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+  .fav-btn:hover{color:var(--accent-ink);background:var(--surface2)}
+  .fav-btn[aria-pressed="true"]{color:var(--accent)}
+  .fav-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted);cursor:pointer;font-family:inherit}
+  .fav-toggle:hover{color:var(--accent-ink);border-color:var(--accent)}
+  .fav-toggle[aria-pressed="true"]{background:linear-gradient(135deg,var(--accent),var(--accent2));border-color:transparent;color:#fff}
+  .fav-count{background:var(--surface2);color:var(--muted);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700}
+  .fav-toggle[aria-pressed="true"] .fav-count{background:rgba(255,255,255,.25);color:#fff}
   /* Footer */
   footer{border-top:1px solid var(--border);margin-top:56px;background:var(--surface)}
   .foot-in{max-width:1160px;margin:0 auto;padding:46px 20px 28px;display:grid;grid-template-columns:1.6fr 2fr 1fr 1fr 1fr;gap:32px}
@@ -423,23 +432,113 @@
       navToggle.textContent = open ? '✕' : '☰';
     });
   }
-  var input = document.getElementById('toolSearch');
-  if (input) {
-    input.addEventListener('input', function () {
-      var q = input.value.trim().toLowerCase(), anyVisible = false;
-      document.querySelectorAll('.tool').forEach(function (card) {
-        var hit = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
-        card.style.display = hit ? '' : 'none';
-        if (hit) anyVisible = true;
-      });
-      document.querySelectorAll('.cat').forEach(function (sec) {
-        var visible = sec.querySelectorAll('.tool:not([style*="none"])').length;
-        sec.style.display = visible ? '' : 'none';
-      });
-      var nr = document.getElementById('noResults');
-      if (nr) nr.style.display = anyVisible ? 'none' : 'block';
-    });
+  /* Favorites: star button on every tool card + "My Favorites" filter.
+     Saved in this browser only (localStorage key 'aot-favorites', tool URLs).
+     No account, no backend, no tracking. Cards are rendered by index.md and
+     _includes/category-tools.html with identical .tool markup, so the star
+     is injected here once and works on homepage + category pages alike. */
+  var FAV_KEY = 'aot-favorites';
+  function loadFavs() {
+    try {
+      var v = JSON.parse(localStorage.getItem(FAV_KEY) || '[]');
+      return Array.isArray(v) ? v : [];
+    } catch (e) { return []; }
   }
+  var favs = loadFavs();
+  var favSet = {};
+  favs.forEach(function (u) { favSet[u] = true; });
+  var favOnly = false;
+  var input = document.getElementById('toolSearch');
+  var cards = document.querySelectorAll('.tool');
+
+  function paintStar(btn, url, name) {
+    var on = !!favSet[url];
+    btn.textContent = on ? '★' : '☆';
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.setAttribute('aria-label', (on ? 'Remove ' : 'Save ') + name + (on ? ' from favorites' : ' to favorites'));
+    btn.title = on ? 'Remove from favorites' : 'Save to favorites';
+  }
+  function saveFavs() {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(favs)); } catch (e) {}
+  }
+
+  var favToggle = null, favCount = null, favEmpty = null;
+  function paintToggle() {
+    if (favCount) favCount.textContent = favs.length;
+    if (favToggle) favToggle.setAttribute('aria-pressed', favOnly ? 'true' : 'false');
+  }
+  function applyFilters() {
+    var q = input ? input.value.trim().toLowerCase() : '', anyVisible = false;
+    cards.forEach(function (card) {
+      var hitSearch = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var hitFav = !favOnly || !!favSet[card.getAttribute('data-fav-url')];
+      var hit = hitSearch && hitFav;
+      card.style.display = hit ? '' : 'none';
+      if (hit) anyVisible = true;
+    });
+    document.querySelectorAll('.cat').forEach(function (sec) {
+      var visible = sec.querySelectorAll('.tool:not([style*="none"])').length;
+      sec.style.display = visible ? '' : 'none';
+    });
+    var nr = document.getElementById('noResults');
+    if (favOnly && favs.length === 0) {
+      if (favEmpty) favEmpty.style.display = 'block';
+      if (nr) nr.style.display = 'none';
+    } else {
+      if (favEmpty) favEmpty.style.display = 'none';
+      if (nr) nr.style.display = anyVisible ? 'none' : 'block';
+    }
+  }
+
+  cards.forEach(function (card) {
+    var link = card.querySelector('.tool-name');
+    var head = card.querySelector('.tool-head');
+    if (!link || !head) return;
+    var url = link.getAttribute('href');
+    var name = link.textContent.trim();
+    card.setAttribute('data-fav-url', url);
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'fav-btn';
+    paintStar(btn, url, name);
+    btn.addEventListener('click', function () {
+      if (favSet[url]) {
+        delete favSet[url];
+        favs = favs.filter(function (u) { return u !== url; });
+      } else {
+        favSet[url] = true;
+        favs.push(url);
+      }
+      saveFavs();
+      paintStar(btn, url, name);
+      paintToggle();
+      if (favOnly) applyFilters();
+    });
+    head.appendChild(btn);
+  });
+
+  if (input && cards.length) {
+    favToggle = document.createElement('button');
+    favToggle.type = 'button';
+    favToggle.className = 'fav-toggle';
+    favToggle.setAttribute('aria-pressed', 'false');
+    favToggle.innerHTML = '★ My Favorites <span class="fav-count">0</span>';
+    favCount = favToggle.querySelector('.fav-count');
+    input.parentNode.insertBefore(favToggle, input.nextSibling);
+    favEmpty = document.createElement('div');
+    favEmpty.id = 'favEmpty';
+    favEmpty.className = 'noresults';
+    favEmpty.textContent = 'No favorites yet — tap ☆ on any tool to save it here.';
+    var nrEl = document.getElementById('noResults');
+    if (nrEl && nrEl.parentNode) nrEl.parentNode.insertBefore(favEmpty, nrEl);
+    favToggle.addEventListener('click', function () {
+      favOnly = !favOnly;
+      paintToggle();
+      applyFilters();
+    });
+    paintToggle();
+  }
+  if (input) input.addEventListener('input', applyFilters);
 </script>
 </body>
 </html>

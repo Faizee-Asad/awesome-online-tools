@@ -8,7 +8,7 @@ description: "Browse 100+ free online tools submitted by their makers — calcul
   <input id="toolSearch" class="search" type="search" placeholder="🔍 Search {{ site.data.tools | size }} tools… try 'pdf', 'calculator', 'json'" aria-label="Search tools">
   <div class="chips">
   {% assign categories = site.data.tools | group_by: "category" %}
-  {% for group in categories %}<a class="chip" href="#{{ group.name | slugify }}">{{ group.name }}</a> {% endfor %}
+  {% for group in categories %}<a class="chip" href="/category/{{ group.name | slugify }}/">{{ group.name }}</a> {% endfor %}
   </div>
 </div>
 
@@ -54,7 +54,7 @@ description: "Browse 100+ free online tools submitted by their makers — calcul
   <table>
     <thead><tr><th>Category</th><th>Tools listed</th></tr></thead>
     <tbody>
-    {% for group in categories %}<tr><td><a href="#{{ group.name | slugify }}">{{ group.name }}</a></td><td>{{ group.items | size }}</td></tr>
+    {% for group in categories %}<tr><td><a href="/category/{{ group.name | slugify }}/">{{ group.name }}</a></td><td>{{ group.items | size }}</td></tr>
     {% endfor %}</tbody>
   </table>
 </section>

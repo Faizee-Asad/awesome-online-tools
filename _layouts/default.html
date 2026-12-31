@@ -238,13 +238,25 @@
   .noresults{display:none;text-align:center;color:var(--muted);padding:34px 0;font-size:16px}
   /* Footer */
   footer{border-top:1px solid var(--border);margin-top:56px;background:var(--surface)}
-  .foot-in{max-width:1160px;margin:0 auto;padding:46px 20px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+  .foot-in{max-width:1160px;margin:0 auto;padding:46px 20px 28px;display:grid;grid-template-columns:1.6fr 2fr 1fr 1fr 1fr;gap:32px}
   .foot-brand p{color:var(--muted);font-size:14px;max-width:320px;margin:14px 0 0}
   .foot-col h4{margin:0 0 12px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
   .foot-col a{display:block;color:var(--text);font-size:14.5px;padding:4px 0}
   .foot-col a:hover{color:var(--accent-ink);text-decoration:none}
   .foot-bottom{border-top:1px solid var(--border)}
   .foot-bottom-in{max-width:1160px;margin:0 auto;padding:16px 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:13.5px}
+  .foot-cats{columns:2;column-gap:20px}
+  /* Header categories dropdown (native <details>, no JS) */
+  .nav-drop{position:relative}
+  .nav-drop summary{list-style:none;cursor:pointer;color:var(--muted);font-weight:600;font-size:14.5px;padding:7px 11px;border-radius:999px;white-space:nowrap}
+  .nav-drop summary::-webkit-details-marker{display:none}
+  .nav-drop summary:hover,.nav-drop summary[aria-current="page"]{color:var(--text);background:var(--surface2)}
+  .nav-drop-menu{position:absolute;top:calc(100% + 8px);left:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:440px;max-width:90vw;padding:10px;background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}
+  .nav .nav-drop-menu a{display:block;font-size:14px;padding:6px 10px;border-radius:8px;white-space:nowrap}
+  @media (max-width:720px){
+    .nav-drop summary{padding:10px 12px;border-radius:10px;background:var(--surface2);font-size:14px}
+    .nav-drop-menu{position:static;width:auto;max-width:none;margin:4px 0 2px;box-shadow:none}
+  }
   /* Tablet */
   @media (max-width:1024px){
     .grid{grid-template-columns:repeat(2,1fr)}
@@ -299,6 +311,13 @@
   <nav class="nav" id="mainNav" aria-label="Main">
     <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
     <a href="{{ '/' | relative_url }}#tools">Browse Tools</a>
+    {% assign nav_categories = site.data.tools | group_by: "category" %}
+    <details class="nav-drop">
+      <summary{% if page.url contains "/category/" %} aria-current="page"{% endif %}>Categories ▾</summary>
+      <div class="nav-drop-menu">
+      {% for group in nav_categories %}<a href="/category/{{ group.name | slugify }}/">{{ group.name }}</a>
+      {% endfor %}</div>
+    </details>
     <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
     <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
   </nav>
@@ -344,6 +363,12 @@
         <span>Awesome <span class="word-accent">Online Tools</span></span>
       </a>
       <p>A free community directory of online tools. Every tool here was submitted by its maker and reviewed live before listing.</p>
+    </div>
+    <div class="foot-col">
+      <h4>Categories</h4>
+      <div class="foot-cats">
+      {% for group in nav_categories %}<a href="/category/{{ group.name | slugify }}/">{{ group.name }}</a>
+      {% endfor %}</div>
     </div>
     <div class="foot-col">
       <h4>Directory</h4>

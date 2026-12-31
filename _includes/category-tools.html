@@ -1,0 +1,71 @@
+{% comment %}
+  Category page body — data-driven from _data/tools.json.
+  Used by the stubs in category/*.md (one stub per category, front matter
+  sets `category`, `title`, `description`, `intro`). Tool lists and counts
+  update automatically on every batch merge; nothing here is hand-listed.
+  Card markup/classes intentionally match index.md so category pages look
+  identical to the homepage. Homepage and layout are not modified.
+{% endcomment %}
+{% assign tools = site.data.tools | where: "category", page.category %}
+<style>
+  /* Category pages use the wide directory width, not the narrow text-page
+     width the shared layout applies to hide_hero pages. Scoped to this
+     include only, so the homepage and other pages are unaffected. */
+  .wrap.page{max-width:1160px}
+  .cat-intro{color:var(--muted);max-width:760px;margin:0 0 6px}
+  .cat-intro strong{color:var(--text)}
+  .other-cats{margin:44px 0 6px}
+  .other-cats h2{font-size:23px;margin:0 0 4px;letter-spacing:-.01em}
+</style>
+
+<p class="cat-intro">{{ page.intro }} This page lists <strong>{{ tools | size }} community-submitted {{ page.category | downcase }}</strong> — every one reviewed live before listing, free or freemium, and usable right in your browser with no signup needed to browse.</p>
+
+<div class="toolbar">
+  <input id="toolSearch" class="search" type="search" placeholder="🔍 Search {{ tools | size }} {{ page.category | downcase }}…" aria-label="Search {{ page.category }}">
+</div>
+
+<section class="cat" id="{{ page.category | slugify }}">
+  <h2>{{ page.category }} <span class="count">· {{ tools | size }} tools</span></h2>
+  <div class="grid">
+  {% for tool in tools %}
+    {% assign domain = tool.url | remove: "https://" | remove: "http://" | split: "/" | first %}
+    <div class="tool">
+      <div class="tool-head">
+        <img src="https://www.google.com/s2/favicons?domain={{ domain }}&sz=64" alt="{{ tool.name | escape }} icon" width="22" height="22" loading="lazy">
+        <a class="tool-name" href="{{ tool.url }}">{{ tool.name | escape }}</a>
+      </div>
+      <p>{{ tool.description | escape }}</p>
+      <div class="meta">
+        <span class="price">{{ tool.pricing | escape }}</span>
+        <a class="visit" href="{{ tool.url }}">Visit →</a>
+      </div>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+
+<div id="noResults" class="noresults">No tools match your search. Try another keyword — or <a href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">submit it</a> if it should be here.</div>
+
+<section class="other-cats">
+  <h2>Browse other categories</h2>
+  <div class="chips">
+  {% assign categories = site.data.tools | group_by: "category" %}
+  {% for group in categories %}{% unless group.name == page.category %}<a class="chip" href="/category/{{ group.name | slugify }}/">{{ group.name }} · {{ group.items | size }}</a> {% endunless %}{% endfor %}
+  </div>
+  <p class="cat-intro" style="margin-top:18px">Looking for something else? Browse <a href="/">all {{ site.data.tools | size }} tools on the homepage</a>, or <a href="https://github.com/utilzyhubtools/awesome-online-tools/issues/new/choose">submit your own tool free</a> — listings are community-submitted and reviewed live before they appear.</p>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "numberOfItems": {{ tools | size }},
+  "itemListElement": [
+    {% for tool in tools %}{ "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ tool.name | jsonify }}, "url": {{ tool.url | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>

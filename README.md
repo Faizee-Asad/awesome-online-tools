@@ -125,6 +125,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PixelPress 200 KB Photo Comparison](https://pressmypixels.com/resize-image-to-200kb) — Compare two JPEG exports below two hundred thousand bytes at full resolution and choose which version preserves the details needed. _Freemium_
 - [VisualNest Image Compressor](https://visualnest.si/lab/image-compressor) — Compress up to thirty JPG, PNG or WebP images at once, set a target size in KB, processed in your browser. _Free_
 - [UNFCK Compress Image to Exact Size](https://unfck.site/tools/compress-image-to-size) — Compress images to an exact target size such as 20KB, 50KB or 100KB, choosing output format in your browser. _Free_
+- [PixelToolHub Image Compressor](https://pixeltoolhub.com/image-tools?tool=compress) — Compress images in your browser and download smaller files for sharing, storage and online uploads, alongside resize, crop and convert tools. _Free_
 
 ### Finance Tools
 
@@ -301,6 +302,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [RektCalc](https://rektcalc.com/) — Free crypto futures calculator for liquidation price, position sizing, profit and loss, and funding rates across major exchanges. _Free_
 - [Hard Money Loan Calculator](https://usecoverline.com/calculators/hard-money-loan/) — Size a flip loan with points, fees and interest to see all-in annual cost and cash the deal needs. _Free_
 - [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) — Chrome extension auditing missing Amazon EU and UK VAT invoices, exporting PDF ZIP archives and four-sheet Excel summaries locally. _Freemium_
+- [FeeCraft](https://feecraftcalcu.com/) — Thirty-six free fee calculators for freelancers and sellers covering PayPal, Stripe, Wise, Upwork, Fiverr, eBay and Etsy, running in your browser. _Free_
 
 ### Developer Tools
 
@@ -374,6 +376,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Wix Blog Export Converter](https://prometheus-maker.github.io/wix-blog-export/) — Convert a Wix blog RSS feed into a WordPress WXR file, Markdown ZIP or CSV directly in your browser, free. _Free_
 - [APK Analyzer](https://www.toolsofweb.com/tools/dev/apk-analyzer) — Inspect an APK in your browser for permissions, exported components, deep links, signer fingerprint and decoded AndroidManifest, with nothing uploaded. _Free_
 - [ACRDraft](https://acrdraft.crisplo.com/) — Local-first WCAG 2.1 Level A and AA accessibility auditor with 50-criterion manual verification workbench and watermarked preview exports. _Freemium_
+- [NC Viewer](https://gravnest.com/tools/nc-viewer) — Explore three-axis CNC toolpaths in your browser, inspect G-code rapids, feeds and arcs, and export a path report without signing up. _Free_
 
 ### Calculator Tools
 
@@ -684,6 +687,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [OvertimeKit](https://overtimekit.pages.dev/) — US overtime pay calculator covering FLSA time-and-a-half, state daily-overtime rules, blended rates and 2026 no-tax-on-overtime deduction. _Free_
 - [Chalk & Rule Cleaning Quote Calculator](https://chalkandrule.com/cleaning-calculator/) — Create Good, Better and Best cleaning quotes from square footage, rooms, visit frequency, add-ons, tax and recurring discounts. _Free_
 - [Güneş Paneli Maliyeti](https://gunespanelimaliyeti.com/#hesap) — Turkish calculator estimating solar panel system size, installation cost, annual savings and payback by province and electricity use. _Free_
+- [Bowlsmith Segmented Bowl Turning Calculator](https://apps.newideas.cc/bowlsmith/) — Calculate segmented woodturning miter angles, segment edge lengths, strip widths, saw kerf and wood totals in fractional inches or millimetres, with exports. _Free_
+- [Youth Baseball Pitch Count Calculator](https://apps.newideas.cc/baseball-pitch-count/) — Track youth baseball pitch counts and calculate mandatory Little League and USA Pitch Smart rest days with exact next eligible playing dates. _Free_
+- [CPMROASCalc](https://cpmroascalc.com/) — Calculate advertising CPM, break-even ROAS and target acquisition cost, then compare profit and unit economics across three advertising channels. _Free_
+- [DewPointMath](https://dewpointmath.com/) — Calculate dew point from temperature and humidity, compare it with surface temperature for condensation risk, and export results as CSV. _Free_
+- [SteelBOMCalc](https://steelbomcalc.com/) — Estimate steel plate, pipe, tubing, bar and beam weights, combine line items and export a bill of materials with truckload totals. _Free_
+- [CalcDaily](https://calcdaily.app/) — Use forty-two free calculators for dates, money, health and maths that run instantly in your browser without signing up or uploading data. _Free_
 
 ### AI Tools
 
@@ -837,6 +846,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [KeyBench](https://typingtestfree.online/) — Take timed typing tests measuring words per minute, accuracy, consistency and weak keys, with practice texts and no account. _Free_
 - [NENE.im Science Simulators](https://nene.im) — Play interactive 3D science simulators covering astronomy, physics and Earth science, with fact-checked explanations and no login required. _Free_
 - [Click Counter Now – Tally Chart Maker](https://clickcounternow.com/tally-chart/) — Record a class vote, group tally marks by five, check totals, and print or save the completed tally chart. _Free_
+- [SlidesFetch](https://slidesfetch.com/) — Download public SlideShare presentations as PDF, PPT or PPTX by pasting the link, choosing slides and quality, without signing up. _Free_
 
 ### PDF Tools
 
@@ -901,6 +911,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [ToolConv](https://toolconv.com/) — Fifty free local-first browser utilities for PDF, image, spreadsheet, developer data and unit conversion, with no sign-up or watermarks. _Free_
 - [CivicReflow](https://civicreflow.crisplo.com/) — Browser-local ADA Title II PDF accessibility triage that reflows simple documents into semantic HTML5 or WordPress Gutenberg blocks. _Freemium_
 - [SignLane](https://signlane.runlocaltools.com/) — Fill PDF forms, add signatures and dates, permanently redact text, and merge, split or compress PDFs entirely in-browser. _Freemium_
+- [ConvertEasy PDF Editor](https://pdf-editor.converteasy.online/) — Edit, sign, highlight, merge, split, compress and convert PDFs with twenty-one free browser tools, including JPG, Word and Excel conversions. _Free_
+- [Finrowly](https://finrowly.com/) — Convert bank statement and credit card PDFs into Excel or CSV in your browser, checking balances and duplicates before downloading the export. _Freemium_
+- [PDF2gos](https://pdf2gos.pages.dev/) — Convert, create, scan, sign and manage PDFs with thirty-three free browser tools, including photo resizing to target kilobyte sizes, no sign-up. _Free_
 
 ### Productivity Tools
 
@@ -998,6 +1011,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [AllTools Online](https://all-tools-tech.vercel.app/) — Hub of 57 free on-device PDF, image, design, developer and utility tools that run in your browser without signup. _Free_
 - [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps with sourced facts on ownership, country, self-hosting and free plans, without signing in. _Free_
 - [GPS Speedometer](https://www.gpsspeedometer.net/) — Live GPS speedometer showing your current speed in the browser, free with no app install or signup required. _Free_
+- [DailyFate](https://dahdaw213.github.io/dailyfate-site/app/) — Daily energy check-ins with four local companion voices, two-minute atomic habits and tarot, rune and I Ching draws, stored on your device. _Freemium_
 
 ### Travel Tools
 
@@ -1017,6 +1031,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Europe Strike Calendar](https://esim.feivora.com/en/europe-strike-calendar/) — Subscribe to European train, metro and airport strike updates for your city in iPhone, Google or Outlook calendar apps. _Free_
 - [SpeediDash](https://speedidash.com/) — Browser GPS speedometer showing live speed in km/h, mph or knots, with dial, digital, map and mirrored head-up display views. _Free_
 - [Routenplaner NZ Asien](https://croupier-nz-asien.github.io/nz-asien-route/) — Route planner for New Zealand and Southeast Asia: build map routes with places, season colours, must-sees, budget, timing and checklist. _Free_
+- [GPX Viewer + Privacy Trimmer](https://www.toolsofweb.com/tools/file/gpx-viewer) — View GPX routes in your browser with distance, moving time, elevation, splits and heart rate, then trim private home points before sharing. _Free_
+- [TripShelf](https://tripshelf.pages.dev/?lang=en) — Plan trips across twenty-one countries and seventy-three cities with day-by-day itineraries, estimated costs and booking links, without signing up. _Free_
+- [Seoul Shelf](https://seoulshelf-tools.pages.dev/?lang=en) — Plan Korea trips with two hundred seventy suggested itineraries across twenty-four regions, day-by-day routes and estimated daily costs, without signing up. _Free_
 
 ### Design Tools
 
@@ -1046,6 +1063,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [LAVITTO Flooring Visualiser](https://lavitto.com.au/colours/visualiser) — Preview thirty-two hybrid and laminate flooring colours in your own room photo with automatic floor detection and adjustable board direction. _Free_
 - [FontsGenOnline](https://fontsgenonline.com/) — Generate fancy text in 150+ font styles per tool for social posts and names, then copy, paste or download PNG. _Free_
 - [AdPack Meta Ad Size & Safe-Zone Spec Checker](https://adpack.crisplo.com/free-meta-ad-size-spec-checker) — Check Meta Feed, Stories and Reels ad dimensions and aspect ratios, and preview UI safe zones on local images privately. _Freemium_
+- [Website Themes Hub](https://huain12.github.io/website-themes-hub/) — Browse eighteen free responsive HTML website templates with live demos and instant zip downloads for business, portfolio, blog, shop and landing pages. _Free_
+- [Pixelnit Image to Crochet Pattern](https://pixelnit.com/image-to-crochet-pattern) — Convert JPG, PNG or WebP photos into crochet tapestry grid charts with two to sixteen colours, written rows and printable exports locally. _Free_
+- [VelvetSeal](https://seal.deepfundai.com/) — Seal digital keepsake letters into shareable URL links with wax-seal unsealing, recipient-timezone midnight locks and local Polaroid photo previews, no signup. _Freemium_
 
 ### SEO Tools
 
